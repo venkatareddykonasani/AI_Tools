@@ -1,0 +1,1001 @@
+Date,Year,Quarter,Business_Segment,Business_Unit,Region,Customer_Type,Orders,Revenue,Cost,Profit,On_Time_Delivery_%,Profit_Margin_%
+2024-04-07,2024,Q2,Shipping,Sanmar Shipping,India,Channel Partner,7,5871915,4620189.2,1251725.8,87,21.32
+2025-09-29,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Institutional,35,14426545,9974274.27,4452270.73,85,30.86
+2025-11-05,2025,Q4,Chemicals,TCI Sanmar,South East Asia,Channel Partner,43,18041080,13534044.35,4507035.65,87,24.98
+2024-04-27,2024,Q2,Steel Foundries,Matrix Metals,Europe,Export,10,7147310,5161400.0,1985910.0,75,27.79
+2025-06-14,2025,Q2,Chemicals,TCI Sanmar,South East Asia,Industrial,42,24806460,19992601.84,4813858.16,93,19.41
+2024-03-16,2024,Q1,Speciality Chemicals,Cabot Sanmar,Middle East,Industrial,38,21722396,16041026.85,5681369.15,91,26.15
+2024-10-25,2024,Q4,Chemicals,TCI Sanmar,Middle East,Export,110,43326580,31823798.94,11502781.06,82,26.55
+2024-11-16,2024,Q4,Engineering Technologies,XOMOX Sanmar,South East Asia,Industrial,9,12085740,7261608.76,4824131.24,86,39.92
+2025-02-18,2025,Q1,Shipping,Sanmar Shipping,North America,Institutional,17,39189896,31698246.82,7491649.18,78,19.12
+2025-02-06,2025,Q1,Chemicals,Chemplast Sanmar,South East Asia,Industrial,81,27119124,19680573.43,7438550.57,98,27.43
+2024-09-25,2024,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Institutional,24,35791944,21707935.97,14084008.03,90,39.35
+2024-02-04,2024,Q1,Steel Foundries,Matrix Metals,Middle East,Institutional,34,28546638,23361347.11,5185290.89,77,18.16
+2025-06-24,2025,Q2,Chemicals,TCI Sanmar,South East Asia,Channel Partner,115,57947005,45532712.49,12414292.51,91,21.42
+2024-02-28,2024,Q1,Chemicals,Chemplast Sanmar,Middle East,Industrial,115,58886555,45041262.56,13845292.44,94,23.51
+2025-09-17,2025,Q3,Engineering Technologies,BS&B Safety Systems,India,Industrial,5,2432940,1541887.4,891052.6,85,36.62
+2025-11-28,2025,Q4,Chemicals,Chemplast Sanmar,North America,Export,83,43757102,30133203.92,13623898.08,94,31.14
+2025-06-20,2025,Q2,Chemicals,TCI Sanmar,Europe,Channel Partner,47,19271363,14433817.58,4837545.42,98,25.1
+2024-06-20,2024,Q2,Chemicals,Chemplast Cuddalore Vinyls,India,Industrial,39,21906807,17447907.07,4458899.93,87,20.35
+2024-12-27,2024,Q4,Shipping,Sanmar Shipping,North America,Channel Partner,20,46794580,34939764.88,11854815.12,72,25.33
+2025-09-07,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Institutional,27,8207784,6377528.1,1830255.9,97,22.3
+2025-08-04,2025,Q3,Shipping,Sanmar Shipping,Europe,Export,9,8916768,6922371.31,1994396.69,74,22.37
+2024-06-05,2024,Q2,Steel Foundries,Matrix Metals,Europe,Institutional,24,27212640,21806842.09,5405797.91,87,19.87
+2025-07-19,2025,Q3,Chemicals,TCI Sanmar,India,Institutional,52,12592164,10181926.99,2410237.01,89,19.14
+2025-08-22,2025,Q3,Shipping,Sanmar Shipping,Middle East,Institutional,4,3852528,3204600.49,647927.51,80,16.82
+2024-10-05,2024,Q4,Engineering Technologies,BS&B Safety Systems,Europe,Industrial,37,14890095,10633451.77,4256643.23,86,28.59
+2024-08-25,2024,Q3,Engineering Technologies,Flowserve Sanmar,Europe,Institutional,14,19155332,12430006.89,6725325.11,79,35.11
+2025-02-24,2025,Q1,Speciality Chemicals,Cabot Sanmar,South East Asia,Export,24,19502640,12194760.43,7307879.57,89,37.47
+2025-01-03,2025,Q1,Shipping,Sanmar Shipping,Middle East,Industrial,16,29525568,23679776.73,5845791.27,80,19.8
+2024-03-25,2024,Q1,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,13,17158271,10339382.82,6818888.18,96,39.74
+2025-09-12,2025,Q3,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,35,24301830,19353222.15,4948607.85,87,20.36
+2025-12-02,2025,Q4,Steel Foundries,Matrix Metals,Europe,Export,22,25910456,19899051.9,6011404.1,91,23.2
+2024-09-08,2024,Q3,Engineering Technologies,Flowserve Sanmar,India,Institutional,16,9026192,6375432.0,2650760.0,83,29.37
+2024-11-08,2024,Q4,Chemicals,Chemplast Cuddalore Vinyls,Europe,Industrial,56,11441528,8683953.55,2757574.45,87,24.1
+2025-06-27,2025,Q2,Speciality Chemicals,Cabot Sanmar,Middle East,Industrial,65,25817220,16236354.62,9580865.38,87,37.11
+2025-08-06,2025,Q3,Shipping,Sanmar Shipping,Europe,Channel Partner,5,10644415,7842757.05,2801657.95,73,26.32
+2025-12-19,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Export,11,8774975,6562398.64,2212576.36,90,25.21
+2024-12-04,2024,Q4,Steel Foundries,Matrix Metals,India,Channel Partner,20,10063020,7570155.88,2492864.12,94,24.77
+2025-02-16,2025,Q1,Shipping,Sanmar Shipping,India,Channel Partner,3,6867366,5263599.7,1603766.3,88,23.35
+2024-10-01,2024,Q4,Speciality Chemicals,Cabot Sanmar,Middle East,Channel Partner,34,20458650,13008234.25,7450415.75,87,36.42
+2025-01-17,2025,Q1,Steel Foundries,Matrix Metals,India,Institutional,20,22901480,18094940.17,4806539.83,81,20.99
+2025-04-25,2025,Q2,Steel Foundries,Matrix Metals,India,Channel Partner,32,25785024,19148638.35,6636385.65,87,25.74
+2025-07-04,2025,Q3,Speciality Chemicals,Cabot Sanmar,Europe,Export,73,59442732,45860566.85,13582165.15,88,22.85
+2024-02-27,2024,Q1,Chemicals,Chemplast Sanmar,India,Industrial,73,35365507,25711667.26,9653839.74,97,27.3
+2025-11-04,2025,Q4,Shipping,Sanmar Shipping,South East Asia,Channel Partner,16,24160256,20521992.7,3638263.3,87,15.06
+2024-05-28,2024,Q2,Speciality Chemicals,Cabot Sanmar,Europe,Export,61,53562148,39841650.14,13720497.86,91,25.62
+2024-12-17,2024,Q4,Shipping,Sanmar Shipping,India,Channel Partner,16,13392592,10219269.45,3173322.55,85,23.69
+2024-08-02,2024,Q3,Steel Foundries,Matrix Metals,South East Asia,Industrial,20,34347620,26944176.31,7403443.69,92,21.55
+2024-04-19,2024,Q2,Shipping,Sanmar Shipping,North America,Industrial,11,26859877,21821076.38,5038800.62,92,18.76
+2025-09-07,2025,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Export,74,45556250,32012910.86,13543339.14,80,29.73
+2024-10-01,2024,Q4,Speciality Chemicals,Cabot Sanmar,North America,Channel Partner,11,7621889,5647008.49,1974880.51,92,25.91
+2025-01-15,2025,Q1,Chemicals,Chemplast Cuddalore Vinyls,North America,Industrial,107,22164515,15505104.11,6659410.89,84,30.05
+2025-01-15,2025,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Export,31,38386401,27277081.75,11109319.25,96,28.94
+2024-05-03,2024,Q2,Engineering Technologies,XOMOX Sanmar,Europe,Institutional,25,27490575,18374267.52,9116307.48,93,33.16
+2025-04-17,2025,Q2,Chemicals,Chemplast Sanmar,Europe,Channel Partner,103,52174135,40852737.72,11321397.28,86,21.7
+2025-06-19,2025,Q2,Shipping,Sanmar Shipping,India,Institutional,8,6636400,5202649.47,1433750.53,78,21.6
+2025-09-26,2025,Q3,Engineering Technologies,BS&B Safety Systems,India,Industrial,31,32219385,20567442.09,11651942.91,78,36.16
+2024-06-12,2024,Q2,Shipping,Sanmar Shipping,Europe,Industrial,7,10950198,8618376.77,2331821.23,76,21.29
+2024-12-24,2024,Q4,Steel Foundries,Matrix Metals,North America,Industrial,29,35621396,25190333.52,10431062.48,83,29.28
+2024-12-30,2024,Q4,Engineering Technologies,Flowserve Sanmar,South East Asia,Export,17,6831348,4963439.55,1867908.45,92,27.34
+2025-05-07,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Channel Partner,19,45822414,37017651.98,8804762.02,79,19.21
+2024-09-06,2024,Q3,Steel Foundries,Matrix Metals,North America,Industrial,20,18057900,14161534.66,3896365.34,87,21.58
+2024-01-25,2024,Q1,Speciality Chemicals,Cabot Sanmar,North America,Channel Partner,11,9192810,7116401.81,2076408.19,90,22.59
+2025-02-13,2025,Q1,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Export,68,17511768,12768205.01,4743562.99,85,27.09
+2025-10-17,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Industrial,52,31135260,19890735.84,11244524.16,88,36.12
+2024-06-30,2024,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Export,6,5636904,4098183.02,1538720.98,87,27.3
+2025-10-24,2025,Q4,Steel Foundries,Matrix Metals,Middle East,Institutional,24,39985992,33881965.37,6104026.63,81,15.27
+2025-07-14,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,North America,Industrial,120,27713880,18847460.04,8866419.96,85,31.99
+2024-09-05,2024,Q3,Shipping,Sanmar Shipping,South East Asia,Channel Partner,6,10759086,8270029.29,2489056.71,92,23.13
+2024-11-10,2024,Q4,Engineering Technologies,Flowserve Sanmar,Europe,Institutional,25,24121925,14970476.52,9151448.48,93,37.94
+2024-11-23,2024,Q4,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Institutional,69,60965088,40519169.18,20445918.82,82,33.54
+2024-05-09,2024,Q2,Chemicals,TCI Sanmar,North America,Export,90,16844130,12730435.59,4113694.41,95,24.42
+2024-01-11,2024,Q1,Chemicals,Chemplast Sanmar,South East Asia,Export,105,36960000,26523786.62,10436213.38,94,28.24
+2024-01-19,2024,Q1,Shipping,Sanmar Shipping,Middle East,Export,3,6825978,5587753.58,1238224.42,75,18.14
+2025-08-16,2025,Q3,Shipping,Sanmar Shipping,India,Industrial,9,9572868,8154246.84,1418621.16,72,14.82
+2024-12-16,2024,Q4,Shipping,Sanmar Shipping,Europe,Institutional,20,41379180,33046695.47,8332484.53,77,20.14
+2025-10-06,2025,Q4,Shipping,Sanmar Shipping,South East Asia,Export,5,9919035,7314802.17,2604232.83,88,26.25
+2024-02-27,2024,Q1,Steel Foundries,Matrix Metals,South East Asia,Institutional,28,36315468,25880971.12,10434496.88,90,28.73
+2024-11-23,2024,Q4,Shipping,Sanmar Shipping,South East Asia,Institutional,3,2103408,1630748.43,472659.57,85,22.47
+2024-12-11,2024,Q4,Shipping,Sanmar Shipping,India,Institutional,20,34604940,25092477.0,9512463.0,79,27.49
+2025-04-21,2025,Q2,Steel Foundries,Matrix Metals,North America,Industrial,26,44470348,35574946.65,8895401.35,92,20.0
+2024-04-05,2024,Q2,Shipping,Sanmar Shipping,Middle East,Institutional,9,18945810,13786811.68,5158998.32,83,27.23
+2025-04-29,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Export,38,17815692,12318474.57,5497217.43,89,30.86
+2024-05-03,2024,Q2,Engineering Technologies,Flowserve Sanmar,Europe,Channel Partner,8,11146816,7833409.78,3313406.22,83,29.73
+2025-11-07,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Export,60,47895420,31768414.85,16127005.15,89,33.67
+2025-08-03,2025,Q3,Engineering Technologies,BS&B Safety Systems,Europe,Industrial,17,8462668,5733797.82,2728870.18,84,32.25
+2024-05-04,2024,Q2,Chemicals,Chemplast Sanmar,South East Asia,Export,58,9635888,7438857.96,2197030.04,88,22.8
+2025-05-14,2025,Q2,Steel Foundries,Matrix Metals,Europe,Industrial,26,22861150,16005773.56,6855376.44,77,29.99
+2024-03-20,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,India,Channel Partner,75,61752225,40383415.32,21368809.68,94,34.6
+2025-05-18,2025,Q2,Chemicals,Chemplast Sanmar,North America,Industrial,84,17304336,13735321.96,3569014.04,83,20.62
+2024-07-17,2024,Q3,Steel Foundries,Matrix Metals,South East Asia,Export,33,38380353,27026614.98,11353738.02,91,29.58
+2024-08-21,2024,Q3,Shipping,Sanmar Shipping,South East Asia,Institutional,14,9820706,7178384.01,2642321.99,87,26.91
+2025-12-06,2025,Q4,Engineering Technologies,BS&B Safety Systems,North America,Industrial,16,19988912,13592657.22,6396254.78,81,32.0
+2024-10-16,2024,Q4,Shipping,Sanmar Shipping,Middle East,Institutional,12,28431024,22962588.76,5468435.24,77,19.23
+2025-10-24,2025,Q4,Chemicals,Chemplast Sanmar,Europe,Institutional,37,11840333,8178752.31,3661580.69,87,30.92
+2024-09-03,2024,Q3,Speciality Chemicals,Cabot Sanmar,Europe,Industrial,27,7559271,5491536.63,2067734.37,84,27.35
+2025-01-09,2025,Q1,Shipping,Sanmar Shipping,Middle East,Industrial,11,21809557,16312347.88,5497209.12,86,25.21
+2024-05-19,2024,Q2,Chemicals,TCI Sanmar,North America,Channel Partner,31,9452241,7428317.07,2023923.93,90,21.41
+2025-10-05,2025,Q4,Chemicals,Chemplast Sanmar,India,Institutional,93,51225330,36223453.29,15001876.71,87,29.29
+2025-01-22,2025,Q1,Chemicals,Chemplast Sanmar,India,Export,73,33038486,26772373.86,6266112.14,82,18.97
+2025-12-14,2025,Q4,Steel Foundries,Matrix Metals,Europe,Channel Partner,34,45348860,32955488.35,12393371.65,84,27.33
+2025-07-19,2025,Q3,Chemicals,TCI Sanmar,South East Asia,Export,50,17246100,13056845.29,4189254.71,95,24.29
+2025-10-13,2025,Q4,Engineering Technologies,Flowserve Sanmar,North America,Industrial,7,7879879,5401597.01,2478281.99,85,31.45
+2025-03-05,2025,Q1,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Industrial,101,40209514,27491937.97,12717576.03,98,31.63
+2025-09-21,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Institutional,99,28235196,21831011.18,6404184.82,83,22.68
+2025-04-08,2025,Q2,Steel Foundries,Matrix Metals,North America,Channel Partner,22,32860146,26426129.45,6434016.55,75,19.58
+2024-04-22,2024,Q2,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Industrial,106,35363190,25578864.78,9784325.22,93,27.67
+2025-10-22,2025,Q4,Steel Foundries,Matrix Metals,India,Export,20,11157820,9483964.52,1673855.48,90,15.0
+2025-02-24,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Export,32,25490848,19290724.51,6200123.49,88,24.32
+2025-03-10,2025,Q1,Steel Foundries,Matrix Metals,Europe,Channel Partner,28,50397396,37641056.25,12756339.75,82,25.31
+2025-02-13,2025,Q1,Engineering Technologies,XOMOX Sanmar,South East Asia,Industrial,26,31405634,19275921.61,12129712.39,84,38.62
+2024-09-29,2024,Q3,Engineering Technologies,XOMOX Sanmar,North America,Channel Partner,38,54215816,36962623.68,17253192.32,79,31.82
+2025-09-18,2025,Q3,Engineering Technologies,XOMOX Sanmar,North America,Institutional,38,51535182,35186945.31,16348236.69,92,31.72
+2024-12-16,2024,Q4,Shipping,Sanmar Shipping,South East Asia,Institutional,16,30439952,24885752.38,5554199.62,81,18.25
+2024-12-26,2024,Q4,Shipping,Sanmar Shipping,India,Institutional,9,6697467,5448454.07,1249012.93,73,18.65
+2025-04-08,2025,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Channel Partner,10,13138550,9557803.51,3580746.49,84,27.25
+2024-11-24,2024,Q4,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Industrial,80,60583200,46703166.07,13880033.93,87,22.91
+2025-10-11,2025,Q4,Engineering Technologies,Flowserve Sanmar,Middle East,Export,40,43316120,28496586.61,14819533.39,78,34.21
+2024-12-30,2024,Q4,Steel Foundries,Matrix Metals,Europe,Industrial,23,18672849,13076013.19,5596835.81,87,29.97
+2024-11-23,2024,Q4,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,36,29968596,21760746.06,8207849.94,91,27.39
+2025-08-08,2025,Q3,Shipping,Sanmar Shipping,Europe,Industrial,13,14860755,12040357.47,2820397.53,74,18.98
+2025-11-08,2025,Q4,Chemicals,Chemplast Sanmar,India,Industrial,96,53137824,39433192.5,13704631.5,92,25.79
+2024-03-15,2024,Q1,Engineering Technologies,BS&B Safety Systems,India,Institutional,12,9828888,6975780.23,2853107.77,85,29.03
+2025-07-01,2025,Q3,Steel Foundries,Matrix Metals,Middle East,Industrial,10,15857320,11485098.57,4372221.43,75,27.57
+2025-09-25,2025,Q3,Shipping,Sanmar Shipping,North America,Industrial,5,4467510,3574376.56,893133.44,72,19.99
+2025-10-09,2025,Q4,Engineering Technologies,XOMOX Sanmar,Europe,Channel Partner,11,8014457,5895403.33,2119053.67,83,26.44
+2025-09-29,2025,Q3,Engineering Technologies,Flowserve Sanmar,South East Asia,Industrial,16,7615376,5651549.19,1963826.81,93,25.79
+2025-03-02,2025,Q1,Shipping,Sanmar Shipping,Middle East,Industrial,19,22570974,17947582.13,4623391.87,76,20.48
+2025-02-08,2025,Q1,Engineering Technologies,XOMOX Sanmar,Middle East,Export,9,8417547,5488333.79,2929213.21,92,34.8
+2025-08-07,2025,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Channel Partner,73,45378187,31950654.76,13427532.24,81,29.59
+2025-11-08,2025,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Institutional,36,49261104,36600693.72,12660410.28,90,25.7
+2025-01-16,2025,Q1,Speciality Chemicals,Cabot Sanmar,India,Industrial,23,13069497,10097082.64,2972414.36,83,22.74
+2025-01-06,2025,Q1,Chemicals,Chemplast Cuddalore Vinyls,Europe,Institutional,23,7281501,5607279.81,1674221.19,95,22.99
+2025-02-24,2025,Q1,Shipping,Sanmar Shipping,South East Asia,Export,18,35972946,27120361.74,8852584.26,73,24.61
+2025-07-29,2025,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Institutional,9,4622535,2947343.47,1675191.53,78,36.24
+2024-03-08,2024,Q1,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Industrial,108,63636732,51219288.41,12417443.59,96,19.51
+2024-01-06,2024,Q1,Shipping,Sanmar Shipping,North America,Institutional,6,5505834,4650616.68,855217.32,87,15.53
+2025-02-09,2025,Q1,Chemicals,Chemplast Cuddalore Vinyls,India,Export,85,50108690,38368603.19,11740086.81,98,23.43
+2025-11-11,2025,Q4,Chemicals,Chemplast Sanmar,India,Institutional,78,37873758,27529303.65,10344454.35,93,27.31
+2024-01-16,2024,Q1,Shipping,Sanmar Shipping,India,Industrial,16,23366960,18806556.51,4560403.49,83,19.52
+2025-12-07,2025,Q4,Chemicals,Chemplast Sanmar,South East Asia,Channel Partner,46,16738802,12712820.64,4025981.36,86,24.05
+2024-03-15,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,North America,Export,32,27225888,17561394.19,9664493.81,88,35.5
+2024-02-22,2024,Q1,Steel Foundries,Matrix Metals,North America,Institutional,14,14797538,10532381.95,4265156.05,94,28.82
+2024-10-18,2024,Q4,Steel Foundries,Matrix Metals,Europe,Institutional,10,16768770,12239701.4,4529068.6,86,27.01
+2025-06-08,2025,Q2,Chemicals,TCI Sanmar,South East Asia,Channel Partner,44,24317920,16753451.75,7564468.25,94,31.11
+2025-05-04,2025,Q2,Shipping,Sanmar Shipping,North America,Industrial,12,27157920,22040473.0,5117447.0,93,18.84
+2024-05-30,2024,Q2,Shipping,Sanmar Shipping,India,Industrial,7,6806961,5206689.02,1600271.98,91,23.51
+2024-11-08,2024,Q4,Chemicals,TCI Sanmar,South East Asia,Export,73,12639220,8730510.79,3908709.21,96,30.93
+2025-10-08,2025,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Middle East,Industrial,18,26167644,17902414.04,8265229.96,87,31.59
+2025-03-14,2025,Q1,Shipping,Sanmar Shipping,North America,Export,11,12589445,10283172.22,2306272.78,91,18.32
+2024-05-10,2024,Q2,Steel Foundries,Matrix Metals,India,Export,24,27085512,20303199.24,6782312.76,80,25.04
+2025-03-31,2025,Q1,Chemicals,Chemplast Sanmar,India,Institutional,111,43790277,35550346.34,8239930.66,88,18.82
+2024-03-24,2024,Q1,Steel Foundries,Matrix Metals,South East Asia,Industrial,26,27518062,20443218.2,7074843.8,86,25.71
+2025-04-13,2025,Q2,Steel Foundries,Matrix Metals,Middle East,Export,14,7927878,6341053.61,1586824.39,75,20.02
+2024-02-09,2024,Q1,Engineering Technologies,XOMOX Sanmar,North America,Channel Partner,28,23676716,15955146.19,7721569.81,93,32.61
+2024-05-29,2024,Q2,Chemicals,Chemplast Sanmar,Middle East,Export,92,31697036,25268575.35,6428460.65,94,20.28
+2024-02-21,2024,Q1,Speciality Chemicals,Cabot Sanmar,North America,Industrial,48,42646416,32513548.87,10132867.13,85,23.76
+2024-02-29,2024,Q1,Steel Foundries,Matrix Metals,Middle East,Institutional,30,19171650,16201460.45,2970189.55,84,15.49
+2025-06-26,2025,Q2,Chemicals,TCI Sanmar,Middle East,Industrial,110,21403580,15266137.74,6137442.26,94,28.67
+2025-12-04,2025,Q4,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,19,26836303,22640954.0,4195349.0,84,15.63
+2025-02-07,2025,Q1,Chemicals,Chemplast Sanmar,Middle East,Export,82,18158818,13470490.19,4688327.81,88,25.82
+2024-06-22,2024,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Middle East,Industrial,27,25273701,17599519.29,7674181.71,81,30.36
+2024-01-31,2024,Q1,Shipping,Sanmar Shipping,India,Channel Partner,16,32024720,26682048.45,5342671.55,81,16.68
+2025-11-16,2025,Q4,Speciality Chemicals,Cabot Sanmar,South East Asia,Industrial,59,49663840,34709318.09,14954521.91,95,30.11
+2024-06-26,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Channel Partner,50,43518050,31911100.91,11606949.09,87,26.67
+2024-03-21,2024,Q1,Engineering Technologies,XOMOX Sanmar,Europe,Institutional,16,10966736,8119029.12,2847706.88,79,25.97
+2025-10-28,2025,Q4,Steel Foundries,Matrix Metals,South East Asia,Export,16,21387456,16327452.0,5060004.0,90,23.66
+2024-06-22,2024,Q2,Engineering Technologies,Flowserve Sanmar,Middle East,Channel Partner,24,35699712,23508064.48,12191647.52,92,34.15
+2024-02-05,2024,Q1,Steel Foundries,Matrix Metals,Europe,Export,15,11026740,7798438.34,3228301.66,77,29.28
+2025-07-17,2025,Q3,Steel Foundries,Matrix Metals,North America,Export,32,21014496,16329535.7,4684960.3,85,22.29
+2025-09-14,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,Europe,Export,89,41186174,30328560.51,10857613.49,87,26.36
+2024-05-16,2024,Q2,Steel Foundries,Matrix Metals,North America,Industrial,24,37953912,30576238.38,7377673.62,91,19.44
+2025-05-15,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Channel Partner,6,12727362,11150144.3,1577217.7,74,12.39
+2025-08-09,2025,Q3,Speciality Chemicals,Cabot Sanmar,Middle East,Channel Partner,53,47509730,36372102.55,11137627.45,82,23.44
+2024-05-02,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Institutional,65,42910140,30575346.81,12334793.19,97,28.75
+2024-05-21,2024,Q2,Steel Foundries,Matrix Metals,South East Asia,Export,24,14998296,12350986.51,2647309.49,87,17.65
+2024-08-01,2024,Q3,Shipping,Sanmar Shipping,India,Export,12,24449004,18807818.95,5641185.05,84,23.07
+2024-11-26,2024,Q4,Shipping,Sanmar Shipping,Middle East,Institutional,18,33651162,26613242.54,7037919.46,88,20.91
+2025-05-26,2025,Q2,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,18,22116096,15716550.27,6399545.73,89,28.94
+2025-12-08,2025,Q4,Steel Foundries,Matrix Metals,South East Asia,Industrial,29,41388771,32076827.3,9311943.7,76,22.5
+2025-06-15,2025,Q2,Chemicals,Chemplast Cuddalore Vinyls,North America,Industrial,97,29100291,20017621.93,9082669.07,92,31.21
+2025-10-07,2025,Q4,Steel Foundries,Matrix Metals,Middle East,Export,34,28801060,21293303.04,7507756.96,91,26.07
+2024-03-07,2024,Q1,Chemicals,TCI Sanmar,South East Asia,Channel Partner,65,14015430,10376558.46,3638871.54,97,25.96
+2024-04-29,2024,Q2,Shipping,Sanmar Shipping,Middle East,Export,5,12217105,10490058.53,1727046.47,75,14.14
+2024-01-05,2024,Q1,Speciality Chemicals,Cabot Sanmar,North America,Industrial,26,17030000,12565957.29,4464042.71,95,26.21
+2025-07-29,2025,Q3,Steel Foundries,Matrix Metals,India,Industrial,12,13100976,9987935.47,3113040.53,87,23.76
+2024-01-08,2024,Q1,Steel Foundries,Matrix Metals,North America,Channel Partner,21,14893137,12319379.14,2573757.86,85,17.28
+2025-03-16,2025,Q1,Chemicals,TCI Sanmar,Middle East,Channel Partner,69,12554964,9026348.01,3528615.99,89,28.11
+2025-09-30,2025,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Channel Partner,80,27942080,19093281.11,8848798.89,95,31.67
+2025-06-17,2025,Q2,Steel Foundries,Matrix Metals,South East Asia,Export,19,15462542,12318624.58,3143917.42,83,20.33
+2025-04-19,2025,Q2,Engineering Technologies,Flowserve Sanmar,Europe,Channel Partner,33,14282466,8963215.95,5319250.05,94,37.24
+2024-12-15,2024,Q4,Steel Foundries,Matrix Metals,South East Asia,Industrial,35,23987250,19253046.96,4734203.04,78,19.74
+2024-12-17,2024,Q4,Shipping,Sanmar Shipping,North America,Institutional,20,45587460,33240124.06,12347335.94,90,27.08
+2025-03-08,2025,Q1,Speciality Chemicals,Cabot Sanmar,Europe,Institutional,12,5383128,3999100.4,1384027.6,87,25.71
+2025-11-10,2025,Q4,Engineering Technologies,BS&B Safety Systems,India,Export,27,21677706,14278642.19,7399063.81,79,34.13
+2024-04-01,2024,Q2,Shipping,Sanmar Shipping,Europe,Industrial,9,17999541,14961688.29,3037852.71,89,16.88
+2024-10-06,2024,Q4,Chemicals,TCI Sanmar,South East Asia,Export,35,11051705,8211340.65,2840364.35,85,25.7
+2025-06-10,2025,Q2,Engineering Technologies,XOMOX Sanmar,Middle East,Export,11,8674556,5364145.57,3310410.43,94,38.16
+2024-06-16,2024,Q2,Chemicals,Chemplast Sanmar,North America,Industrial,33,6217794,5039989.93,1177804.07,91,18.94
+2025-12-29,2025,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Export,37,30425174,20268390.64,10156783.36,89,33.38
+2025-04-22,2025,Q2,Shipping,Sanmar Shipping,Middle East,Industrial,15,35842425,26952476.86,8889948.14,92,24.8
+2025-12-23,2025,Q4,Shipping,Sanmar Shipping,Europe,Industrial,12,15681564,11832845.14,3848718.86,93,24.54
+2024-05-04,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Export,57,44304162,28208423.91,16095738.09,91,36.33
+2025-03-01,2025,Q1,Chemicals,Chemplast Cuddalore Vinyls,North America,Institutional,33,16574547,12977725.45,3596821.55,90,21.7
+2025-04-12,2025,Q2,Speciality Chemicals,Cabot Sanmar,India,Industrial,58,20511526,13756661.22,6754864.78,90,32.93
+2025-07-14,2025,Q3,Shipping,Sanmar Shipping,North America,Channel Partner,6,6473430,4776263.38,1697166.62,87,26.22
+2024-06-09,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,India,Institutional,78,25548822,17248107.39,8300714.61,93,32.49
+2025-12-19,2025,Q4,Shipping,Sanmar Shipping,Middle East,Industrial,14,30163994,25705981.7,4458012.3,90,14.78
+2025-06-14,2025,Q2,Steel Foundries,Matrix Metals,Europe,Channel Partner,23,39637556,33240556.76,6396999.24,93,16.14
+2025-09-17,2025,Q3,Steel Foundries,Matrix Metals,India,Export,24,42411288,29996140.13,12415147.87,81,29.27
+2025-12-27,2025,Q4,Shipping,Sanmar Shipping,South East Asia,Export,4,8399912,6931166.15,1468745.85,75,17.49
+2024-03-29,2024,Q1,Chemicals,Chemplast Sanmar,South East Asia,Institutional,42,12039426,9750412.38,2289013.62,89,19.01
+2024-10-13,2024,Q4,Engineering Technologies,Flowserve Sanmar,South East Asia,Institutional,26,35031516,21699057.12,13332458.88,91,38.06
+2025-04-05,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Export,65,28352870,21672533.11,6680336.89,86,23.56
+2024-08-08,2024,Q3,Chemicals,TCI Sanmar,South East Asia,Institutional,53,10811576,7951041.92,2860534.08,94,26.46
+2024-05-19,2024,Q2,Steel Foundries,Matrix Metals,South East Asia,Institutional,23,31513680,22699505.55,8814174.45,87,27.97
+2025-04-07,2025,Q2,Steel Foundries,Matrix Metals,Europe,Export,15,21546855,17688638.32,3858216.68,92,17.91
+2025-01-18,2025,Q1,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Channel Partner,90,15274620,11522947.23,3751672.77,86,24.56
+2025-11-18,2025,Q4,Chemicals,TCI Sanmar,India,Institutional,50,21262700,14751380.72,6511319.28,89,30.62
+2024-11-25,2024,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Export,30,22104510,13503735.54,8600774.46,84,38.91
+2025-05-03,2025,Q2,Shipping,Sanmar Shipping,India,Export,15,12275610,9591535.83,2684074.17,77,21.87
+2025-09-03,2025,Q3,Speciality Chemicals,Custom Manufactured Chemicals,North America,Export,42,13100388,8340035.52,4760352.48,95,36.34
+2025-08-01,2025,Q3,Engineering Technologies,BS&B Safety Systems,Middle East,Export,25,19957750,13284357.28,6673392.72,78,33.44
+2024-09-07,2024,Q3,Chemicals,TCI Sanmar,Europe,Export,57,21473097,17143468.31,4329628.69,83,20.16
+2025-03-01,2025,Q1,Shipping,Sanmar Shipping,India,Industrial,14,25250806,18483380.68,6767425.32,81,26.8
+2025-06-19,2025,Q2,Chemicals,Chemplast Sanmar,India,Industrial,27,15249087,11784438.55,3464648.45,94,22.72
+2025-01-12,2025,Q1,Chemicals,Chemplast Sanmar,Middle East,Channel Partner,113,52004295,40975146.63,11029148.37,88,21.21
+2024-12-02,2024,Q4,Engineering Technologies,XOMOX Sanmar,Middle East,Export,19,13355708,8984287.91,4371420.09,83,32.73
+2024-05-31,2024,Q2,Steel Foundries,Matrix Metals,Europe,Industrial,19,33775920,27584321.77,6191598.23,75,18.33
+2024-08-07,2024,Q3,Steel Foundries,Matrix Metals,Europe,Institutional,24,20371872,14845959.05,5525912.95,91,27.13
+2025-07-19,2025,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Export,42,31613694,21775583.14,9838110.86,83,31.12
+2025-10-25,2025,Q4,Steel Foundries,Matrix Metals,Middle East,Channel Partner,16,26556752,21404849.94,5151902.06,88,19.4
+2025-03-08,2025,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Industrial,34,22234402,15550965.53,6683436.47,85,30.06
+2025-10-20,2025,Q4,Steel Foundries,Matrix Metals,India,Industrial,20,24018760,19417173.36,4601586.64,81,19.16
+2024-09-12,2024,Q3,Engineering Technologies,BS&B Safety Systems,Middle East,Industrial,24,21091752,15860537.35,5231214.65,89,24.8
+2024-06-15,2024,Q2,Steel Foundries,Matrix Metals,Middle East,Industrial,30,19480590,14043798.09,5436791.91,82,27.91
+2025-02-22,2025,Q1,Shipping,Sanmar Shipping,Middle East,Export,17,35270546,29055817.96,6214728.04,77,17.62
+2024-08-03,2024,Q3,Chemicals,Chemplast Sanmar,Middle East,Export,28,14054208,10249199.38,3805008.62,89,27.07
+2024-01-02,2024,Q1,Steel Foundries,Matrix Metals,South East Asia,Institutional,18,27521676,22121355.95,5400320.05,85,19.62
+2025-07-31,2025,Q3,Shipping,Sanmar Shipping,Europe,Channel Partner,14,9921436,7257889.54,2663546.46,83,26.85
+2024-05-12,2024,Q2,Steel Foundries,Matrix Metals,Middle East,Industrial,11,11945362,8419125.48,3526236.52,81,29.52
+2025-07-28,2025,Q3,Shipping,Sanmar Shipping,North America,Institutional,10,15403720,11977133.23,3426586.77,76,22.25
+2024-01-29,2024,Q1,Chemicals,TCI Sanmar,Europe,Channel Partner,75,26516175,19527236.07,6988938.93,82,26.36
+2025-08-15,2025,Q3,Speciality Chemicals,Custom Manufactured Chemicals,India,Channel Partner,54,43398450,32748999.73,10649450.27,83,24.54
+2024-06-30,2024,Q2,Chemicals,Chemplast Cuddalore Vinyls,North America,Channel Partner,95,27634170,20568105.97,7066064.03,90,25.57
+2025-08-27,2025,Q3,Speciality Chemicals,Cabot Sanmar,Middle East,Channel Partner,25,17647425,12463534.87,5183890.13,80,29.37
+2024-03-20,2024,Q1,Shipping,Sanmar Shipping,India,Export,16,27018704,23380556.55,3638147.45,78,13.47
+2025-06-11,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Export,71,34652686,26335438.6,8317247.4,88,24.0
+2025-09-29,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,Europe,Channel Partner,105,26223120,20607893.64,5615226.36,97,21.41
+2025-09-19,2025,Q3,Chemicals,Chemplast Sanmar,South East Asia,Channel Partner,32,17455200,12756134.47,4699065.53,97,26.92
+2025-08-14,2025,Q3,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,39,34125624,21826581.61,12299042.39,88,36.04
+2025-08-24,2025,Q3,Shipping,Sanmar Shipping,Middle East,Channel Partner,8,17936312,14412919.23,3523392.77,91,19.64
+2025-08-21,2025,Q3,Shipping,Sanmar Shipping,South East Asia,Export,4,4191268,3123573.69,1067694.31,88,25.47
+2025-11-10,2025,Q4,Chemicals,TCI Sanmar,Middle East,Industrial,74,40351238,29306640.66,11044597.34,97,27.37
+2024-05-28,2024,Q2,Engineering Technologies,BS&B Safety Systems,Middle East,Industrial,28,23960300,16547387.47,7412912.53,90,30.94
+2024-07-16,2024,Q3,Engineering Technologies,BS&B Safety Systems,Europe,Export,15,22008555,13321596.23,8686958.77,85,39.47
+2025-08-25,2025,Q3,Engineering Technologies,BS&B Safety Systems,South East Asia,Institutional,39,25430769,15982638.76,9448130.24,89,37.15
+2024-08-06,2024,Q3,Steel Foundries,Matrix Metals,North America,Industrial,26,19881030,14315756.87,5565273.13,88,27.99
+2025-06-24,2025,Q2,Steel Foundries,Matrix Metals,Middle East,Export,27,30778623,21648428.88,9130194.12,83,29.66
+2025-03-09,2025,Q1,Engineering Technologies,BS&B Safety Systems,North America,Institutional,16,18596032,12684125.99,5911906.01,90,31.79
+2025-04-09,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Channel Partner,69,43191585,32086334.0,11105251.0,84,25.71
+2025-09-24,2025,Q3,Shipping,Sanmar Shipping,Middle East,Export,3,6571536,5596032.4,975503.6,81,14.84
+2024-11-12,2024,Q4,Shipping,Sanmar Shipping,North America,Industrial,18,27231192,21442302.44,5788889.56,75,21.26
+2025-02-12,2025,Q1,Speciality Chemicals,Cabot Sanmar,Europe,Export,61,22920018,15403258.36,7516759.64,96,32.8
+2024-01-03,2024,Q1,Speciality Chemicals,Cabot Sanmar,India,Export,68,24020524,15539247.94,8481276.06,95,35.31
+2024-05-01,2024,Q2,Engineering Technologies,XOMOX Sanmar,South East Asia,Industrial,19,14829177,10190322.05,4638854.95,87,31.28
+2024-11-01,2024,Q4,Engineering Technologies,XOMOX Sanmar,India,Channel Partner,5,6713190,4035058.75,2678131.25,82,39.89
+2025-03-08,2025,Q1,Shipping,Sanmar Shipping,North America,Industrial,18,18195660,15037570.39,3158089.61,70,17.36
+2024-12-06,2024,Q4,Chemicals,Chemplast Cuddalore Vinyls,Europe,Institutional,90,51285060,36959655.42,14325404.58,98,27.93
+2025-01-10,2025,Q1,Shipping,Sanmar Shipping,India,Institutional,6,8479236,6243991.51,2235244.49,73,26.36
+2024-02-10,2024,Q1,Speciality Chemicals,Cabot Sanmar,South East Asia,Industrial,79,64985242,40890536.76,24094705.24,84,37.08
+2025-08-25,2025,Q3,Speciality Chemicals,Cabot Sanmar,South East Asia,Institutional,58,31636390,23272202.91,8364187.09,97,26.44
+2024-12-30,2024,Q4,Steel Foundries,Matrix Metals,South East Asia,Institutional,20,33053820,26005493.05,7048326.95,85,21.32
+2025-04-29,2025,Q2,Steel Foundries,Matrix Metals,Europe,Industrial,17,21379404,17146355.7,4233048.3,81,19.8
+2024-06-21,2024,Q2,Shipping,Sanmar Shipping,Middle East,Institutional,6,8197668,6086711.22,2110956.78,82,25.75
+2024-06-27,2024,Q2,Chemicals,Chemplast Sanmar,North America,Channel Partner,81,21087540,14565061.91,6522478.09,95,30.93
+2024-06-20,2024,Q2,Engineering Technologies,BS&B Safety Systems,North America,Export,16,15325008,11373684.14,3951323.86,85,25.78
+2025-05-27,2025,Q2,Shipping,Sanmar Shipping,Middle East,Institutional,17,25178581,19859322.22,5319258.78,89,21.13
+2025-02-03,2025,Q1,Steel Foundries,Matrix Metals,India,Export,34,29557628,22464912.75,7092715.25,91,24.0
+2025-06-08,2025,Q2,Steel Foundries,Matrix Metals,India,Institutional,23,39062372,29331396.78,9730975.22,85,24.91
+2025-02-10,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Export,28,37304568,26829335.12,10475232.88,85,28.08
+2024-03-06,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Institutional,42,12377988,8702474.04,3675513.96,91,29.69
+2025-06-07,2025,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Export,25,15240975,9864827.84,5376147.16,80,35.27
+2024-03-31,2024,Q1,Shipping,Sanmar Shipping,Middle East,Export,15,27440010,23666156.32,3773853.68,88,13.75
+2025-03-14,2025,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Export,35,15970605,11016512.57,4954092.43,83,31.02
+2024-08-12,2024,Q3,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Channel Partner,37,21258424,16903009.65,4355414.35,96,20.49
+2025-02-28,2025,Q1,Chemicals,Chemplast Sanmar,North America,Channel Partner,31,18589677,14646217.49,3943459.51,91,21.21
+2024-09-05,2024,Q3,Shipping,Sanmar Shipping,Europe,Institutional,7,11472930,9538295.33,1934634.67,80,16.86
+2025-05-27,2025,Q2,Shipping,Sanmar Shipping,India,Industrial,18,39114432,32234161.08,6880270.92,92,17.59
+2025-12-20,2025,Q4,Chemicals,Chemplast Sanmar,South East Asia,Channel Partner,66,12335598,9733455.23,2602142.77,98,21.09
+2024-07-29,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,India,Export,45,19449855,12610169.52,6839685.48,81,35.17
+2024-06-27,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Channel Partner,69,50903439,38901228.63,12002210.37,85,23.58
+2024-06-04,2024,Q2,Chemicals,Chemplast Sanmar,North America,Institutional,47,28112157,22237621.8,5874535.2,86,20.9
+2024-08-01,2024,Q3,Steel Foundries,Matrix Metals,Middle East,Industrial,14,17981740,15153629.68,2828110.32,87,15.73
+2024-12-07,2024,Q4,Shipping,Sanmar Shipping,Europe,Industrial,8,16141248,14037419.67,2103828.33,86,13.03
+2024-11-29,2024,Q4,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Industrial,69,35258862,26452095.38,8806766.62,80,24.98
+2025-09-05,2025,Q3,Chemicals,TCI Sanmar,North America,Channel Partner,97,30278841,22980921.25,7297919.75,86,24.1
+2025-07-09,2025,Q3,Shipping,Sanmar Shipping,Middle East,Channel Partner,7,17448585,13065027.5,4383557.5,74,25.12
+2025-08-15,2025,Q3,Engineering Technologies,BS&B Safety Systems,North America,Channel Partner,9,8084997,6044689.45,2040307.55,94,25.24
+2025-07-20,2025,Q3,Steel Foundries,Matrix Metals,India,Channel Partner,35,26442465,21699588.65,4742876.35,89,17.94
+2024-02-12,2024,Q1,Chemicals,Chemplast Cuddalore Vinyls,North America,Channel Partner,50,10241850,7836657.54,2405192.46,89,23.48
+2025-05-22,2025,Q2,Engineering Technologies,XOMOX Sanmar,North America,Institutional,39,31506774,22972793.72,8533980.28,83,27.09
+2024-01-27,2024,Q1,Speciality Chemicals,Cabot Sanmar,South East Asia,Export,60,44818680,33696794.25,11121885.75,81,24.82
+2025-11-21,2025,Q4,Steel Foundries,Matrix Metals,Europe,Institutional,27,32225769,25667395.96,6558373.04,78,20.35
+2024-03-01,2024,Q1,Chemicals,Chemplast Sanmar,North America,Industrial,34,7350392,5272095.49,2078296.51,88,28.27
+2025-06-06,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,India,Institutional,17,9587150,6230805.52,3356344.48,82,35.01
+2025-09-20,2025,Q3,Shipping,Sanmar Shipping,South East Asia,Channel Partner,10,17391900,12923695.97,4468204.03,91,25.69
+2025-10-13,2025,Q4,Engineering Technologies,Flowserve Sanmar,Europe,Channel Partner,25,34597725,21790002.9,12807722.1,82,37.02
+2024-01-15,2024,Q1,Shipping,Sanmar Shipping,Europe,Export,10,17657530,13310396.75,4347133.25,86,24.62
+2025-05-22,2025,Q2,Steel Foundries,Matrix Metals,India,Export,32,21814784,15624424.77,6190359.23,76,28.38
+2024-03-13,2024,Q1,Speciality Chemicals,Cabot Sanmar,India,Industrial,75,37987425,29240984.48,8746440.52,89,23.02
+2025-05-14,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Industrial,10,3267010,2208372.65,1058637.35,96,32.4
+2024-05-07,2024,Q2,Engineering Technologies,BS&B Safety Systems,South East Asia,Industrial,17,17238867,11457628.37,5781238.63,95,33.54
+2024-10-12,2024,Q4,Shipping,Sanmar Shipping,India,Channel Partner,4,5727852,4241601.3,1486250.7,77,25.95
+2024-04-07,2024,Q2,Engineering Technologies,Flowserve Sanmar,North America,Institutional,35,27982535,20283932.0,7698603.0,95,27.51
+2024-06-29,2024,Q2,Speciality Chemicals,Cabot Sanmar,South East Asia,Channel Partner,33,22669185,15616117.59,7053067.41,95,31.11
+2025-04-10,2025,Q2,Shipping,Sanmar Shipping,Europe,Industrial,12,13850472,10663625.78,3186846.22,82,23.01
+2024-11-11,2024,Q4,Chemicals,Chemplast Sanmar,Europe,Export,39,16747809,11924775.22,4823033.78,89,28.8
+2025-07-20,2025,Q3,Engineering Technologies,BS&B Safety Systems,India,Channel Partner,13,5507255,3775287.1,1731967.9,91,31.45
+2025-12-26,2025,Q4,Chemicals,Chemplast Cuddalore Vinyls,India,Industrial,62,24025682,19072304.98,4953377.02,84,20.62
+2025-02-03,2025,Q1,Steel Foundries,Matrix Metals,India,Institutional,12,16378956,13671190.95,2707765.05,81,16.53
+2024-10-17,2024,Q4,Speciality Chemicals,Custom Manufactured Chemicals,North America,Industrial,69,36001302,24790455.92,11210846.08,85,31.14
+2024-04-10,2024,Q2,Speciality Chemicals,Cabot Sanmar,India,Institutional,25,12347775,9403984.35,2943790.65,81,23.84
+2024-01-13,2024,Q1,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Industrial,35,9631615,6706012.65,2925602.35,96,30.37
+2025-09-25,2025,Q3,Engineering Technologies,XOMOX Sanmar,Europe,Institutional,35,37162475,26278521.8,10883953.2,85,29.29
+2025-08-09,2025,Q3,Chemicals,TCI Sanmar,North America,Export,60,32785380,24037972.79,8747407.21,90,26.68
+2025-12-30,2025,Q4,Steel Foundries,Matrix Metals,South East Asia,Institutional,28,29703352,24030368.33,5672983.67,76,19.1
+2024-07-02,2024,Q3,Steel Foundries,Matrix Metals,India,Channel Partner,21,13260870,10786141.47,2474728.53,77,18.66
+2024-11-22,2024,Q4,Steel Foundries,Matrix Metals,India,Industrial,9,11211831,8829443.87,2382387.13,92,21.25
+2025-04-30,2025,Q2,Steel Foundries,Matrix Metals,North America,Export,26,13420680,11176718.37,2243961.63,88,16.72
+2025-03-18,2025,Q1,Speciality Chemicals,Cabot Sanmar,South East Asia,Export,58,41385726,26666296.48,14719429.52,85,35.57
+2024-01-23,2024,Q1,Chemicals,TCI Sanmar,Middle East,Institutional,70,29505350,23182283.26,6323066.74,98,21.43
+2024-07-10,2024,Q3,Steel Foundries,Matrix Metals,India,Industrial,16,14074528,11359878.55,2714649.45,89,19.29
+2024-12-24,2024,Q4,Steel Foundries,Matrix Metals,Europe,Channel Partner,33,27987168,20872136.46,7115031.54,88,25.42
+2024-06-30,2024,Q2,Engineering Technologies,Flowserve Sanmar,Europe,Industrial,25,31651325,23816500.44,7834824.56,79,24.75
+2024-12-06,2024,Q4,Chemicals,Chemplast Sanmar,Middle East,Institutional,100,16222900,11065626.94,5157273.06,85,31.79
+2025-03-20,2025,Q1,Steel Foundries,Matrix Metals,North America,Export,23,19328924,14372664.51,4956259.49,86,25.64
+2024-09-07,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Industrial,56,50206912,36003862.63,14203049.37,90,28.29
+2024-05-25,2024,Q2,Chemicals,Chemplast Sanmar,Middle East,Export,62,32121828,23570058.9,8551769.1,85,26.62
+2024-08-23,2024,Q3,Shipping,Sanmar Shipping,Europe,Institutional,8,6702880,4996419.4,1706460.6,83,25.46
+2024-05-01,2024,Q2,Steel Foundries,Matrix Metals,North America,Export,17,16629995,13121748.49,3508246.51,77,21.1
+2024-10-08,2024,Q4,Chemicals,Chemplast Cuddalore Vinyls,Europe,Export,52,21173880,14741272.18,6432607.82,97,30.38
+2025-03-02,2025,Q1,Engineering Technologies,BS&B Safety Systems,South East Asia,Institutional,29,30983832,20802295.56,10181536.44,87,32.86
+2024-03-08,2024,Q1,Shipping,Sanmar Shipping,India,Channel Partner,20,45275140,35025224.68,10249915.32,79,22.64
+2024-12-17,2024,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Industrial,7,6502293,4108764.04,2393528.96,86,36.81
+2025-12-19,2025,Q4,Shipping,Sanmar Shipping,North America,Industrial,9,20595645,16076881.12,4518763.88,75,21.94
+2025-12-16,2025,Q4,Steel Foundries,Matrix Metals,North America,Channel Partner,12,9438648,6876052.49,2562595.51,79,27.15
+2024-05-24,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Export,35,28913010,18870616.74,10042393.26,82,34.73
+2025-08-10,2025,Q3,Steel Foundries,Matrix Metals,Middle East,Institutional,29,30067925,24387707.21,5680217.79,88,18.89
+2025-11-05,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,India,Industrial,28,13412140,8676245.5,4735894.5,94,35.31
+2025-04-25,2025,Q2,Chemicals,Chemplast Cuddalore Vinyls,India,Industrial,118,68916366,56036966.3,12879399.7,82,18.69
+2024-12-23,2024,Q4,Shipping,Sanmar Shipping,India,Export,20,41387000,34631560.87,6755439.13,84,16.32
+2025-07-22,2025,Q3,Shipping,Sanmar Shipping,Middle East,Export,18,44802342,35853088.86,8949253.14,71,19.97
+2025-08-04,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,North America,Institutional,113,48343547,37898982.51,10444564.49,92,21.6
+2025-04-01,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,India,Channel Partner,14,12038894,8961536.95,3077357.05,88,25.56
+2024-02-16,2024,Q1,Chemicals,TCI Sanmar,South East Asia,Channel Partner,100,33966200,24511774.05,9454425.95,94,27.83
+2024-10-08,2024,Q4,Steel Foundries,Matrix Metals,North America,Institutional,29,16040712,12673971.57,3366740.43,83,20.99
+2024-10-31,2024,Q4,Speciality Chemicals,Cabot Sanmar,Middle East,Export,57,34798443,26639027.24,8159415.76,88,23.45
+2024-01-20,2024,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Industrial,17,12805182,8747012.26,4058169.74,95,31.69
+2025-02-08,2025,Q1,Engineering Technologies,Flowserve Sanmar,North America,Institutional,27,31204467,20149251.26,11055215.74,78,35.43
+2025-06-10,2025,Q2,Steel Foundries,Matrix Metals,India,Export,23,14110431,11107558.51,3002872.49,90,21.28
+2025-06-17,2025,Q2,Steel Foundries,Matrix Metals,Europe,Channel Partner,20,27506960,21072247.66,6434712.34,76,23.39
+2024-11-10,2024,Q4,Shipping,Sanmar Shipping,Middle East,Industrial,15,18055320,15406770.42,2648549.58,85,14.67
+2024-03-27,2024,Q1,Shipping,Sanmar Shipping,South East Asia,Export,20,20926520,17115161.47,3811358.53,74,18.21
+2025-12-10,2025,Q4,Shipping,Sanmar Shipping,Europe,Export,11,27040079,20894687.0,6145392.0,81,22.73
+2024-05-09,2024,Q2,Speciality Chemicals,Cabot Sanmar,Europe,Industrial,79,32072973,20402077.14,11670895.86,85,36.39
+2025-01-20,2025,Q1,Speciality Chemicals,Cabot Sanmar,Europe,Industrial,37,30639515,21917295.26,8722219.74,82,28.47
+2024-11-06,2024,Q4,Shipping,Sanmar Shipping,Middle East,Industrial,6,4784832,3649160.53,1135671.47,87,23.73
+2024-01-22,2024,Q1,Steel Foundries,Matrix Metals,South East Asia,Institutional,16,13039824,10783322.35,2256501.65,86,17.3
+2024-12-22,2024,Q4,Shipping,Sanmar Shipping,India,Institutional,9,11215197,8204193.63,3011003.37,70,26.85
+2024-10-24,2024,Q4,Shipping,Sanmar Shipping,South East Asia,Institutional,20,35126240,30219085.03,4907154.97,93,13.97
+2025-07-27,2025,Q3,Engineering Technologies,Flowserve Sanmar,Europe,Channel Partner,37,26443086,19359216.85,7083869.15,82,26.79
+2024-01-18,2024,Q1,Chemicals,Chemplast Sanmar,Middle East,Industrial,80,38863200,28682993.27,10180206.73,89,26.19
+2025-06-26,2025,Q2,Chemicals,Chemplast Sanmar,India,Industrial,33,8950062,6809961.67,2140100.33,82,23.91
+2025-10-26,2025,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Export,32,40929280,26460354.95,14468925.05,80,35.35
+2024-11-18,2024,Q4,Engineering Technologies,BS&B Safety Systems,Middle East,Channel Partner,10,9771670,6599614.3,3172055.7,80,32.46
+2024-04-09,2024,Q2,Shipping,Sanmar Shipping,India,Export,16,14709056,11448821.7,3260234.3,76,22.16
+2025-04-05,2025,Q2,Steel Foundries,Matrix Metals,North America,Institutional,32,25889312,18277986.63,7611325.37,78,29.4
+2024-06-07,2024,Q2,Shipping,Sanmar Shipping,India,Channel Partner,13,22352720,18249259.08,4103460.92,84,18.36
+2024-01-07,2024,Q1,Shipping,Sanmar Shipping,North America,Export,13,10253230,8911992.4,1341237.6,81,13.08
+2025-05-16,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Channel Partner,14,29783600,24286072.5,5497527.5,82,18.46
+2024-01-25,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Export,80,45487120,30883424.93,14603695.07,82,32.11
+2024-09-04,2024,Q3,Steel Foundries,Matrix Metals,North America,Export,10,14522900,10693020.32,3829879.68,84,26.37
+2024-08-18,2024,Q3,Engineering Technologies,Flowserve Sanmar,South East Asia,Institutional,6,4627368,3191302.54,1436065.46,93,31.03
+2024-12-24,2024,Q4,Steel Foundries,Matrix Metals,India,Channel Partner,9,12073869,9744806.67,2329062.33,75,19.29
+2024-05-04,2024,Q2,Engineering Technologies,Flowserve Sanmar,India,Channel Partner,31,20666150,13420465.23,7245684.77,90,35.06
+2024-09-22,2024,Q3,Shipping,Sanmar Shipping,India,Export,12,16499556,13620043.99,2879512.01,78,17.45
+2024-03-29,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Institutional,47,39886597,28750873.88,11135723.12,95,27.92
+2024-05-18,2024,Q2,Chemicals,Chemplast Sanmar,South East Asia,Institutional,94,51507676,36765817.58,14741858.42,85,28.62
+2024-07-30,2024,Q3,Chemicals,TCI Sanmar,South East Asia,Channel Partner,27,8655957,5983690.96,2672266.04,92,30.87
+2024-05-20,2024,Q2,Shipping,Sanmar Shipping,Middle East,Channel Partner,16,35926208,27256607.72,8669600.28,76,24.13
+2025-12-04,2025,Q4,Steel Foundries,Matrix Metals,Europe,Institutional,13,17802070,12776161.72,5025908.28,75,28.23
+2025-07-15,2025,Q3,Chemicals,TCI Sanmar,Middle East,Institutional,23,12622239,8869143.75,3753095.25,82,29.73
+2025-08-23,2025,Q3,Steel Foundries,Matrix Metals,South East Asia,Export,15,15859260,13113561.85,2745698.15,90,17.31
+2025-02-23,2025,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,India,Institutional,30,36263280,24146551.52,12116728.48,81,33.41
+2024-02-07,2024,Q1,Chemicals,TCI Sanmar,India,Channel Partner,90,47066220,34297281.54,12768938.46,94,27.13
+2024-07-20,2024,Q3,Steel Foundries,Matrix Metals,South East Asia,Institutional,27,13593825,9642715.76,3951109.24,76,29.07
+2024-03-19,2024,Q1,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,24,15189984,11516915.36,3673068.64,79,24.18
+2025-12-09,2025,Q4,Speciality Chemicals,Cabot Sanmar,India,Channel Partner,76,45870180,35641884.74,10228295.26,91,22.3
+2024-10-11,2024,Q4,Chemicals,Chemplast Cuddalore Vinyls,India,Institutional,58,32287556,25599613.99,6687942.01,89,20.71
+2025-10-22,2025,Q4,Speciality Chemicals,Cabot Sanmar,India,Institutional,63,25898418,16954806.38,8943611.62,81,34.53
+2025-06-17,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Export,55,15715205,10574596.7,5140608.3,91,32.71
+2025-11-13,2025,Q4,Shipping,Sanmar Shipping,Europe,Channel Partner,3,6087096,5274951.45,812144.55,92,13.34
+2025-11-16,2025,Q4,Speciality Chemicals,Cabot Sanmar,Europe,Export,49,16368695,11996884.84,4371810.16,96,26.71
+2025-09-24,2025,Q3,Engineering Technologies,Flowserve Sanmar,South East Asia,Channel Partner,16,16801536,11723649.02,5077886.98,92,30.22
+2025-07-13,2025,Q3,Engineering Technologies,Flowserve Sanmar,India,Industrial,35,20682200,13936457.6,6745742.4,94,32.62
+2025-05-17,2025,Q2,Steel Foundries,Matrix Metals,Europe,Industrial,18,10551456,8766565.24,1784890.76,83,16.92
+2024-09-26,2024,Q3,Shipping,Sanmar Shipping,Europe,Institutional,5,5349940,4110998.46,1238941.54,70,23.16
+2024-03-11,2024,Q1,Chemicals,TCI Sanmar,Middle East,Institutional,59,25316841,17310678.65,8006162.35,98,31.62
+2024-09-28,2024,Q3,Engineering Technologies,Flowserve Sanmar,North America,Export,33,14901975,9963610.84,4938364.16,96,33.14
+2025-05-04,2025,Q2,Shipping,Sanmar Shipping,North America,Institutional,4,3239940,2498438.96,741501.04,83,22.89
+2024-11-15,2024,Q4,Chemicals,TCI Sanmar,South East Asia,Channel Partner,27,6891939,4767346.04,2124592.96,86,30.83
+2024-05-22,2024,Q2,Engineering Technologies,XOMOX Sanmar,India,Export,37,18050450,11700597.38,6349852.62,78,35.18
+2024-10-21,2024,Q4,Steel Foundries,Matrix Metals,Europe,Channel Partner,34,24744112,17943168.63,6800943.37,81,27.49
+2024-07-10,2024,Q3,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,40,56081360,42018200.04,14063159.96,94,25.08
+2024-09-21,2024,Q3,Steel Foundries,Matrix Metals,North America,Institutional,21,34195434,27060753.27,7134680.73,90,20.86
+2024-11-03,2024,Q4,Steel Foundries,Matrix Metals,Europe,Industrial,29,22139499,16512454.79,5627044.21,75,25.42
+2024-01-19,2024,Q1,Shipping,Sanmar Shipping,India,Institutional,5,11931610,9093691.17,2837918.83,90,23.78
+2025-03-22,2025,Q1,Engineering Technologies,Flowserve Sanmar,India,Industrial,16,21548944,13098786.06,8450157.94,82,39.21
+2024-09-25,2024,Q3,Engineering Technologies,XOMOX Sanmar,North America,Industrial,40,50354240,31902875.91,18451364.09,94,36.64
+2025-05-28,2025,Q2,Engineering Technologies,XOMOX Sanmar,South East Asia,Channel Partner,34,40144888,28789494.36,11355393.64,89,28.29
+2025-10-31,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Export,68,36214624,28216691.42,7997932.58,97,22.08
+2024-03-19,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,India,Industrial,16,13654560,9410658.57,4243901.43,94,31.08
+2024-07-12,2024,Q3,Chemicals,TCI Sanmar,North America,Export,49,9367918,6684938.25,2682979.75,94,28.64
+2024-11-13,2024,Q4,Chemicals,Chemplast Sanmar,Europe,Institutional,44,21257764,14696830.27,6560933.73,82,30.86
+2025-11-25,2025,Q4,Engineering Technologies,XOMOX Sanmar,North America,Channel Partner,31,15482268,10031052.14,5451215.86,82,35.21
+2025-06-22,2025,Q2,Shipping,Sanmar Shipping,Europe,Channel Partner,10,9014800,7473071.66,1541728.34,74,17.1
+2024-11-08,2024,Q4,Shipping,Sanmar Shipping,Europe,Export,4,6684956,5327212.11,1357743.89,74,20.31
+2024-04-27,2024,Q2,Steel Foundries,Matrix Metals,South East Asia,Industrial,21,26058732,22030804.41,4027927.59,87,15.46
+2025-04-28,2025,Q2,Shipping,Sanmar Shipping,Middle East,Industrial,17,35025763,26798996.45,8226766.55,87,23.49
+2025-01-04,2025,Q1,Chemicals,Chemplast Sanmar,North America,Industrial,59,15554760,12531551.52,3023208.48,86,19.44
+2025-12-30,2025,Q4,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,7,6955466,4523796.76,2431669.24,94,34.96
+2025-09-17,2025,Q3,Steel Foundries,Matrix Metals,India,Institutional,19,31009653,24198532.87,6811120.13,77,21.96
+2025-11-16,2025,Q4,Shipping,Sanmar Shipping,Europe,Export,14,29928080,26315675.75,3612404.25,78,12.07
+2025-09-07,2025,Q3,Steel Foundries,Matrix Metals,Middle East,Institutional,23,16584909,12869121.07,3715787.93,91,22.4
+2025-08-17,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,North America,Channel Partner,56,25915176,19678246.95,6236929.05,98,24.07
+2024-01-22,2024,Q1,Engineering Technologies,BS&B Safety Systems,India,Institutional,32,37372032,23889498.63,13482533.37,91,36.08
+2025-05-27,2025,Q2,Shipping,Sanmar Shipping,North America,Export,18,43613046,38278803.11,5334242.89,79,12.23
+2025-07-23,2025,Q3,Shipping,Sanmar Shipping,North America,Channel Partner,19,14634085,12727402.99,1906682.01,72,13.03
+2024-01-17,2024,Q1,Chemicals,TCI Sanmar,India,Channel Partner,32,16944832,13490806.68,3454025.32,85,20.38
+2024-10-07,2024,Q4,Steel Foundries,Matrix Metals,North America,Industrial,21,27173244,23035696.97,4137547.03,89,15.23
+2024-04-17,2024,Q2,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Institutional,34,7338016,5228585.73,2109430.27,87,28.75
+2025-10-22,2025,Q4,Engineering Technologies,BS&B Safety Systems,Middle East,Industrial,28,25258632,15316591.5,9942040.5,88,39.36
+2025-04-11,2025,Q2,Chemicals,Chemplast Sanmar,Europe,Export,80,44545120,36167037.83,8378082.17,94,18.81
+2025-12-03,2025,Q4,Chemicals,Chemplast Sanmar,India,Industrial,92,40347796,31057734.15,9290061.85,92,23.02
+2024-08-23,2024,Q3,Chemicals,Chemplast Cuddalore Vinyls,North America,Institutional,119,26427163,18797655.81,7629507.19,86,28.87
+2025-08-30,2025,Q3,Chemicals,Chemplast Sanmar,South East Asia,Institutional,39,6293547,4439409.8,1854137.2,88,29.46
+2025-07-06,2025,Q3,Steel Foundries,Matrix Metals,Middle East,Export,34,56003712,42863912.09,13139799.91,87,23.46
+2024-05-11,2024,Q2,Steel Foundries,Matrix Metals,Middle East,Industrial,19,21387084,17790952.57,3596131.43,93,16.81
+2025-08-26,2025,Q3,Engineering Technologies,BS&B Safety Systems,India,Channel Partner,39,23315877,17615164.55,5700712.45,93,24.45
+2025-10-14,2025,Q4,Shipping,Sanmar Shipping,South East Asia,Institutional,7,6696949,4824443.18,1872505.82,84,27.96
+2024-03-25,2024,Q1,Engineering Technologies,XOMOX Sanmar,South East Asia,Channel Partner,26,37716146,25161022.98,12555123.02,95,33.29
+2025-07-13,2025,Q3,Steel Foundries,Matrix Metals,Middle East,Industrial,29,30198918,22198088.88,8000829.12,81,26.49
+2024-02-04,2024,Q1,Shipping,Sanmar Shipping,Europe,Export,15,35173830,27111337.73,8062492.27,82,22.92
+2024-06-18,2024,Q2,Chemicals,TCI Sanmar,Middle East,Export,39,20365371,14078256.61,6287114.39,94,30.87
+2024-03-17,2024,Q1,Chemicals,Chemplast Sanmar,South East Asia,Export,44,21767548,15267266.74,6500281.26,92,29.86
+2025-12-10,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Channel Partner,63,56178486,42143752.24,14034733.76,91,24.98
+2024-05-03,2024,Q2,Speciality Chemicals,Cabot Sanmar,Europe,Institutional,61,19828538,14483677.32,5344860.68,89,26.96
+2025-06-18,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Export,35,10656345,7567474.42,3088870.58,88,28.99
+2025-12-03,2025,Q4,Shipping,Sanmar Shipping,India,Export,7,15426306,12116732.63,3309573.37,73,21.45
+2024-11-07,2024,Q4,Steel Foundries,Matrix Metals,Europe,Institutional,30,28359690,22321056.7,6038633.3,78,21.29
+2024-12-05,2024,Q4,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Channel Partner,28,9696204,7202521.24,2493682.76,89,25.72
+2025-03-29,2025,Q1,Speciality Chemicals,Custom Manufactured Chemicals,India,Institutional,75,47044800,33383148.86,13661651.14,84,29.04
+2025-02-09,2025,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Institutional,13,6286540,4048228.56,2238311.44,94,35.6
+2024-09-19,2024,Q3,Chemicals,TCI Sanmar,India,Export,100,22283600,16268237.48,6015362.52,85,26.99
+2024-06-28,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Export,42,35708568,25239773.26,10468794.74,84,29.32
+2024-09-23,2024,Q3,Engineering Technologies,XOMOX Sanmar,Europe,Channel Partner,16,9465296,6642618.76,2822677.24,78,29.82
+2024-05-05,2024,Q2,Engineering Technologies,XOMOX Sanmar,Middle East,Export,26,17899388,12102292.22,5797095.78,78,32.39
+2025-12-17,2025,Q4,Speciality Chemicals,Cabot Sanmar,India,Industrial,25,19609325,13600250.85,6009074.15,88,30.64
+2024-12-31,2024,Q4,Steel Foundries,Matrix Metals,Middle East,Industrial,35,31833865,23528077.13,8305787.87,93,26.09
+2024-11-01,2024,Q4,Shipping,Sanmar Shipping,South East Asia,Channel Partner,9,18473346,15074502.57,3398843.43,79,18.4
+2024-04-28,2024,Q2,Chemicals,TCI Sanmar,South East Asia,Export,96,46819872,34950483.14,11869388.86,89,25.35
+2025-11-15,2025,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,India,Industrial,19,13039776,8323697.44,4716078.56,89,36.17
+2025-02-25,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Industrial,26,37899056,29668906.33,8230149.67,87,21.72
+2025-01-29,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Institutional,17,15192832,10711583.3,4481248.7,83,29.5
+2025-08-13,2025,Q3,Engineering Technologies,XOMOX Sanmar,India,Industrial,39,29792841,21079825.93,8713015.07,86,29.25
+2025-10-21,2025,Q4,Chemicals,TCI Sanmar,Europe,Channel Partner,29,7063559,5652299.0,1411260.0,97,19.98
+2024-08-12,2024,Q3,Shipping,Sanmar Shipping,North America,Industrial,15,15507885,13399701.48,2108183.52,92,13.59
+2024-11-05,2024,Q4,Steel Foundries,Matrix Metals,North America,Channel Partner,32,35446720,29551018.09,5895701.91,85,16.63
+2024-03-11,2024,Q1,Steel Foundries,Matrix Metals,South East Asia,Export,31,21151269,16671314.62,4479954.38,86,21.18
+2025-01-23,2025,Q1,Engineering Technologies,Flowserve Sanmar,North America,Export,35,51240560,38702897.86,12537662.14,78,24.47
+2024-03-01,2024,Q1,Chemicals,TCI Sanmar,India,Industrial,30,5420880,4374204.11,1046675.89,86,19.31
+2025-06-29,2025,Q2,Engineering Technologies,XOMOX Sanmar,Europe,Industrial,23,15253370,10949830.35,4303539.65,92,28.21
+2024-05-28,2024,Q2,Engineering Technologies,BS&B Safety Systems,South East Asia,Industrial,14,13959848,10194450.47,3765397.53,88,26.97
+2024-04-13,2024,Q2,Chemicals,Chemplast Cuddalore Vinyls,North America,Channel Partner,108,21163032,14686816.48,6476215.52,97,30.6
+2025-12-08,2025,Q4,Shipping,Sanmar Shipping,Middle East,Industrial,5,9404955,7309939.32,2095015.68,92,22.28
+2025-07-28,2025,Q3,Shipping,Sanmar Shipping,Europe,Export,10,15024460,10896224.37,4128235.63,91,27.48
+2024-02-28,2024,Q1,Engineering Technologies,Flowserve Sanmar,North America,Export,37,47368658,35276561.23,12092096.77,79,25.53
+2024-11-29,2024,Q4,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,6,4336956,3032423.87,1304532.13,94,30.08
+2025-05-05,2025,Q2,Engineering Technologies,Flowserve Sanmar,Middle East,Institutional,16,7887584,5093848.07,2793735.93,80,35.42
+2025-08-07,2025,Q3,Chemicals,Chemplast Sanmar,North America,Industrial,22,9793696,7304973.4,2488722.6,82,25.41
+2024-08-14,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Industrial,43,11934607,9165847.82,2768759.18,83,23.2
+2024-05-19,2024,Q2,Shipping,Sanmar Shipping,Europe,Channel Partner,16,24755520,18788668.1,5966851.9,83,24.1
+2025-02-05,2025,Q1,Engineering Technologies,XOMOX Sanmar,South East Asia,Channel Partner,14,13043226,8195533.28,4847692.72,80,37.17
+2024-08-05,2024,Q3,Chemicals,Chemplast Sanmar,Middle East,Industrial,49,23698017,16624988.56,7073028.44,83,29.85
+2025-02-01,2025,Q1,Shipping,Sanmar Shipping,Europe,Institutional,3,5971155,5249457.65,721697.35,91,12.09
+2024-01-19,2024,Q1,Engineering Technologies,XOMOX Sanmar,Middle East,Channel Partner,8,4098504,2664527.46,1433976.54,81,34.99
+2024-11-27,2024,Q4,Chemicals,Chemplast Sanmar,Europe,Channel Partner,112,33780320,23364316.03,10416003.97,84,30.83
+2025-07-08,2025,Q3,Shipping,Sanmar Shipping,India,Export,18,18535230,14874588.43,3660641.57,82,19.75
+2024-03-10,2024,Q1,Shipping,Sanmar Shipping,Europe,Institutional,16,20123024,14842971.59,5280052.41,70,26.24
+2025-10-01,2025,Q4,Speciality Chemicals,Cabot Sanmar,Middle East,Export,25,20845775,12936062.2,7909712.8,94,37.94
+2024-02-06,2024,Q1,Shipping,Sanmar Shipping,Europe,Channel Partner,16,24555056,21500673.68,3054382.32,80,12.44
+2024-09-20,2024,Q3,Chemicals,Chemplast Cuddalore Vinyls,Europe,Industrial,84,22729728,18510103.69,4219624.31,94,18.56
+2025-03-16,2025,Q1,Shipping,Sanmar Shipping,Europe,Export,12,26739396,20294582.75,6444813.25,90,24.1
+2024-08-15,2024,Q3,Steel Foundries,Matrix Metals,Middle East,Industrial,9,8880858,6842487.2,2038370.8,82,22.95
+2025-03-14,2025,Q1,Steel Foundries,Matrix Metals,North America,Industrial,22,11885412,9610128.51,2275283.49,83,19.14
+2025-04-02,2025,Q2,Engineering Technologies,Flowserve Sanmar,Middle East,Channel Partner,18,16984836,11226496.88,5758339.12,90,33.9
+2025-03-01,2025,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Institutional,27,36484857,26440667.13,10044189.87,88,27.53
+2024-11-03,2024,Q4,Shipping,Sanmar Shipping,Europe,Export,13,12199915,8848962.03,3350952.97,89,27.47
+2025-01-14,2025,Q1,Shipping,Sanmar Shipping,India,Institutional,17,38623099,29868669.32,8754429.68,88,22.67
+2025-12-22,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Export,63,48109509,31917408.78,16192100.22,96,33.66
+2025-08-16,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,North America,Channel Partner,113,38081000,29252876.15,8828123.85,82,23.18
+2024-11-20,2024,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Industrial,28,20202756,12155520.73,8047235.27,90,39.83
+2024-04-11,2024,Q2,Speciality Chemicals,Cabot Sanmar,Middle East,Export,59,46786882,35240617.01,11546264.99,86,24.68
+2025-09-18,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,Europe,Institutional,63,17505369,12219557.63,5285811.37,96,30.2
+2025-02-22,2025,Q1,Chemicals,TCI Sanmar,India,Institutional,55,14077855,10478469.85,3599385.15,95,25.57
+2025-03-29,2025,Q1,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Industrial,116,54512576,43811840.19,10700735.81,91,19.63
+2025-11-21,2025,Q4,Shipping,Sanmar Shipping,South East Asia,Institutional,9,7351947,5799009.19,1552937.81,81,21.12
+2024-02-22,2024,Q1,Speciality Chemicals,Cabot Sanmar,Middle East,Institutional,54,19223136,13107503.8,6115632.2,90,31.81
+2025-03-09,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Export,26,14190254,10632185.38,3558068.62,91,25.07
+2025-09-08,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Export,39,16662126,13249626.47,3412499.53,92,20.48
+2024-10-04,2024,Q4,Steel Foundries,Matrix Metals,Middle East,Channel Partner,35,38089940,30473621.8,7616318.2,83,20.0
+2025-04-16,2025,Q2,Shipping,Sanmar Shipping,Middle East,Institutional,6,11708658,10027149.5,1681508.5,85,14.36
+2025-05-08,2025,Q2,Steel Foundries,Matrix Metals,North America,Industrial,30,41873580,29319357.74,12554222.26,80,29.98
+2025-01-22,2025,Q1,Engineering Technologies,BS&B Safety Systems,Middle East,Channel Partner,35,45901205,28553428.36,17347776.64,85,37.79
+2024-12-19,2024,Q4,Shipping,Sanmar Shipping,India,Channel Partner,19,43489100,32155640.73,11333459.27,84,26.06
+2024-04-17,2024,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Export,7,6018285,3798101.22,2220183.78,84,36.89
+2025-05-29,2025,Q2,Chemicals,TCI Sanmar,Europe,Export,101,42176994,29217272.3,12959721.7,90,30.73
+2025-06-15,2025,Q2,Shipping,Sanmar Shipping,Middle East,Institutional,12,22315596,17179215.8,5136380.2,90,23.02
+2025-10-07,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,India,Institutional,47,25217803,18868437.11,6349365.89,83,25.18
+2025-07-01,2025,Q3,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,24,16511064,11483359.27,5027704.73,78,30.45
+2025-02-09,2025,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Channel Partner,80,61665760,44373010.19,17292749.81,97,28.04
+2024-03-05,2024,Q1,Chemicals,Chemplast Sanmar,North America,Institutional,104,51259000,39620216.12,11638783.88,98,22.71
+2024-06-19,2024,Q2,Chemicals,Chemplast Sanmar,Middle East,Institutional,110,22735350,18340600.14,4394749.86,90,19.33
+2024-02-22,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Industrial,16,6447296,4733259.83,1714036.17,95,26.59
+2025-08-22,2025,Q3,Engineering Technologies,Flowserve Sanmar,Europe,Export,15,15409785,11341467.17,4068317.83,80,26.4
+2024-09-21,2024,Q3,Steel Foundries,Matrix Metals,Europe,Industrial,16,21678704,17079553.14,4599150.86,84,21.22
+2024-03-07,2024,Q1,Chemicals,Chemplast Sanmar,South East Asia,Institutional,38,16141640,12966203.14,3175436.86,95,19.67
+2024-08-31,2024,Q3,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Channel Partner,32,17024992,12639023.13,4385968.87,89,25.76
+2024-09-15,2024,Q3,Shipping,Sanmar Shipping,India,Export,17,38990367,29856105.03,9134261.97,87,23.43
+2025-12-01,2025,Q4,Shipping,Sanmar Shipping,North America,Institutional,3,6362961,5191960.54,1171000.46,70,18.4
+2025-07-16,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,Europe,Industrial,114,43728576,33328178.33,10400397.67,86,23.78
+2025-04-17,2025,Q2,Chemicals,Chemplast Cuddalore Vinyls,North America,Institutional,93,39249906,29730269.01,9519636.99,87,24.25
+2025-03-04,2025,Q1,Chemicals,TCI Sanmar,South East Asia,Institutional,32,12922848,10249175.31,2673672.69,83,20.69
+2025-02-03,2025,Q1,Shipping,Sanmar Shipping,South East Asia,Export,7,14368949,11030557.15,3338391.85,91,23.23
+2025-07-05,2025,Q3,Engineering Technologies,BS&B Safety Systems,India,Channel Partner,40,59172560,38441822.11,20730737.89,81,35.03
+2025-01-23,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,27,27383427,20465685.74,6917741.26,91,25.26
+2024-11-09,2024,Q4,Chemicals,TCI Sanmar,India,Channel Partner,97,30084938,23145813.01,6939124.99,83,23.07
+2025-09-17,2025,Q3,Engineering Technologies,BS&B Safety Systems,Europe,Channel Partner,10,4772760,3527904.62,1244855.38,80,26.08
+2024-02-06,2024,Q1,Shipping,Sanmar Shipping,North America,Institutional,3,6565569,5541205.18,1024363.82,81,15.6
+2024-09-18,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Channel Partner,32,13884512,8858968.99,5025543.01,81,36.2
+2024-08-20,2024,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Export,20,10415320,6687663.5,3727656.5,84,35.79
+2025-10-25,2025,Q4,Shipping,Sanmar Shipping,North America,Industrial,10,23419730,19944339.54,3475390.46,85,14.84
+2024-11-06,2024,Q4,Engineering Technologies,BS&B Safety Systems,North America,Export,25,14769800,9908748.82,4861051.18,96,32.91
+2025-06-04,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Institutional,16,32331712,24522831.31,7808880.69,82,24.15
+2025-11-09,2025,Q4,Steel Foundries,Matrix Metals,South East Asia,Institutional,21,17181318,13727801.21,3453516.79,79,20.1
+2025-04-24,2025,Q2,Shipping,Sanmar Shipping,Middle East,Industrial,6,12280758,10658752.62,1622005.38,85,13.21
+2025-02-22,2025,Q1,Chemicals,TCI Sanmar,Middle East,Channel Partner,47,27248109,19543935.68,7704173.32,88,28.27
+2024-09-01,2024,Q3,Shipping,Sanmar Shipping,North America,Export,16,26135936,22556581.91,3579354.09,82,13.7
+2024-08-11,2024,Q3,Steel Foundries,Matrix Metals,Europe,Export,20,15215220,11100022.89,4115197.11,93,27.05
+2025-10-17,2025,Q4,Chemicals,Chemplast Cuddalore Vinyls,North America,Institutional,62,15957560,11740938.99,4216621.01,93,26.42
+2024-08-20,2024,Q3,Speciality Chemicals,Cabot Sanmar,Middle East,Export,57,37007421,23130644.09,13876776.91,80,37.5
+2025-06-29,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Industrial,13,13038506,10336897.45,2701608.55,79,20.72
+2024-10-29,2024,Q4,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Export,66,34530540,26696768.02,7833771.98,82,22.69
+2025-08-05,2025,Q3,Speciality Chemicals,Custom Manufactured Chemicals,North America,Export,50,32413150,23553030.18,8860119.82,90,27.33
+2025-04-15,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Channel Partner,26,7527572,4880547.96,2647024.04,80,35.16
+2025-10-04,2025,Q4,Speciality Chemicals,Cabot Sanmar,India,Export,19,5042695,3535809.43,1506885.57,93,29.88
+2024-02-20,2024,Q1,Shipping,Sanmar Shipping,North America,Export,4,6138624,4977612.16,1161011.84,79,18.91
+2025-06-03,2025,Q2,Chemicals,Chemplast Sanmar,South East Asia,Export,52,11351288,7927756.22,3423531.78,82,30.16
+2024-10-03,2024,Q4,Shipping,Sanmar Shipping,Middle East,Channel Partner,10,17006730,12323825.91,4682904.09,87,27.54
+2024-08-25,2024,Q3,Steel Foundries,Matrix Metals,South East Asia,Industrial,34,20721572,15638803.9,5082768.1,80,24.53
+2025-05-02,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Institutional,6,4581324,3422735.25,1158588.75,90,25.29
+2025-03-24,2025,Q1,Engineering Technologies,Flowserve Sanmar,India,Channel Partner,35,22513890,15536722.44,6977167.56,89,30.99
+2025-11-17,2025,Q4,Engineering Technologies,Flowserve Sanmar,Middle East,Industrial,9,9003483,5603215.8,3400267.2,78,37.77
+2025-06-22,2025,Q2,Steel Foundries,Matrix Metals,Europe,Export,28,15080996,12163919.08,2917076.92,78,19.34
+2025-04-19,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,India,Institutional,57,16294875,12229243.38,4065631.62,85,24.95
+2024-04-24,2024,Q2,Shipping,Sanmar Shipping,Middle East,Industrial,10,21257990,16473686.42,4784303.58,86,22.51
+2025-01-26,2025,Q1,Engineering Technologies,Flowserve Sanmar,Middle East,Channel Partner,23,21397820,15603479.62,5794340.38,95,27.08
+2025-09-14,2025,Q3,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Industrial,27,10822896,8294148.62,2528747.38,97,23.36
+2024-04-24,2024,Q2,Steel Foundries,Matrix Metals,Middle East,Industrial,34,60480458,43752780.43,16727677.57,86,27.66
+2025-12-09,2025,Q4,Shipping,Sanmar Shipping,India,Industrial,5,5521305,4578841.93,942463.07,81,17.07
+2025-04-10,2025,Q2,Speciality Chemicals,Cabot Sanmar,North America,Institutional,26,14585506,10336716.26,4248789.74,94,29.13
+2024-03-11,2024,Q1,Speciality Chemicals,Cabot Sanmar,Middle East,Channel Partner,74,59259718,42452736.8,16806981.2,92,28.36
+2024-02-25,2024,Q1,Chemicals,TCI Sanmar,Europe,Institutional,64,37267392,26034572.93,11232819.07,94,30.14
+2024-01-08,2024,Q1,Shipping,Sanmar Shipping,South East Asia,Export,11,13821841,11240543.91,2581297.09,77,18.68
+2024-10-28,2024,Q4,Engineering Technologies,BS&B Safety Systems,Middle East,Institutional,39,25311000,17351572.37,7959427.63,89,31.45
+2024-03-15,2024,Q1,Chemicals,TCI Sanmar,Europe,Industrial,41,20501394,15415318.92,5086075.08,85,24.81
+2024-02-21,2024,Q1,Chemicals,Chemplast Sanmar,South East Asia,Industrial,117,37797435,26514913.63,11282521.37,82,29.85
+2024-10-07,2024,Q4,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,18,16198848,13734031.95,2464816.05,90,15.22
+2024-09-20,2024,Q3,Speciality Chemicals,Cabot Sanmar,Middle East,Channel Partner,16,10183984,6528901.36,3655082.64,81,35.89
+2025-04-08,2025,Q2,Chemicals,TCI Sanmar,South East Asia,Channel Partner,68,33062620,24443381.88,8619238.12,85,26.07
+2025-02-09,2025,Q1,Shipping,Sanmar Shipping,India,Institutional,19,21808770,16879769.5,4929000.5,77,22.6
+2024-01-25,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Industrial,50,37384250,25404679.05,11979570.95,80,32.04
+2024-09-28,2024,Q3,Speciality Chemicals,Cabot Sanmar,India,Industrial,74,46263912,35346294.59,10917617.41,88,23.6
+2025-09-28,2025,Q3,Shipping,Sanmar Shipping,Middle East,Industrial,18,41331438,29925632.16,11405805.84,86,27.6
+2025-10-10,2025,Q4,Speciality Chemicals,Cabot Sanmar,South East Asia,Institutional,46,28143720,19226375.88,8917344.12,89,31.69
+2025-12-16,2025,Q4,Shipping,Sanmar Shipping,India,Export,14,27037458,23147415.91,3890042.09,88,14.39
+2024-10-24,2024,Q4,Shipping,Sanmar Shipping,India,Export,15,20769225,16414557.06,4354667.94,85,20.97
+2025-11-09,2025,Q4,Chemicals,Chemplast Sanmar,Middle East,Institutional,77,34985335,23991552.71,10993782.29,90,31.42
+2024-11-20,2024,Q4,Engineering Technologies,Flowserve Sanmar,Middle East,Export,38,22819874,14841467.25,7978406.75,79,34.96
+2025-01-21,2025,Q1,Shipping,Sanmar Shipping,North America,Export,4,7013104,5507392.05,1505711.95,82,21.47
+2025-05-03,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Industrial,29,11148441,7778023.26,3370417.74,90,30.23
+2024-08-22,2024,Q3,Chemicals,Chemplast Sanmar,South East Asia,Industrial,102,43599594,35208787.46,8390806.54,88,19.25
+2025-01-06,2025,Q1,Steel Foundries,Matrix Metals,Middle East,Export,12,17128500,14352874.04,2775625.96,91,16.2
+2024-02-19,2024,Q1,Chemicals,Chemplast Sanmar,South East Asia,Channel Partner,61,20150191,15850341.06,4299849.94,82,21.34
+2025-11-24,2025,Q4,Chemicals,Chemplast Cuddalore Vinyls,India,Institutional,35,6440105,4826129.65,1613975.35,82,25.06
+2024-09-02,2024,Q3,Steel Foundries,Matrix Metals,India,Channel Partner,25,29642475,25089772.78,4552702.22,93,15.36
+2024-12-19,2024,Q4,Speciality Chemicals,Custom Manufactured Chemicals,North America,Channel Partner,27,10052964,6561005.16,3491958.84,85,34.74
+2024-11-10,2024,Q4,Engineering Technologies,Flowserve Sanmar,Middle East,Export,15,6665775,4003781.41,2661993.59,93,39.94
+2025-03-22,2025,Q1,Chemicals,Chemplast Sanmar,Europe,Export,105,18489975,14013801.28,4476173.72,88,24.21
+2025-10-22,2025,Q4,Shipping,Sanmar Shipping,Middle East,Industrial,5,3698320,3037865.25,660454.75,87,17.86
+2025-04-06,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Channel Partner,17,19133976,14635934.07,4498041.93,78,23.51
+2025-08-26,2025,Q3,Steel Foundries,Matrix Metals,India,Industrial,28,44289896,33939256.54,10350639.46,88,23.37
+2025-01-07,2025,Q1,Chemicals,TCI Sanmar,South East Asia,Industrial,104,18814432,13161346.27,5653085.73,91,30.05
+2025-04-05,2025,Q2,Steel Foundries,Matrix Metals,South East Asia,Export,23,21093921,15947416.1,5146504.9,93,24.4
+2025-01-09,2025,Q1,Chemicals,TCI Sanmar,Europe,Export,27,16166925,11015896.35,5151028.65,92,31.86
+2024-12-11,2024,Q4,Shipping,Sanmar Shipping,North America,Export,17,22939885,19608630.83,3331254.17,74,14.52
+2024-09-12,2024,Q3,Chemicals,TCI Sanmar,South East Asia,Industrial,37,20465514,16372380.32,4093133.68,86,20.0
+2025-06-26,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Export,17,23809826,20303988.47,3505837.53,86,14.72
+2025-12-20,2025,Q4,Chemicals,TCI Sanmar,India,Industrial,100,44763900,33683650.09,11080249.91,84,24.75
+2025-02-18,2025,Q1,Chemicals,TCI Sanmar,Middle East,Channel Partner,95,35158550,24298509.87,10860040.13,94,30.89
+2025-03-31,2025,Q1,Steel Foundries,Matrix Metals,Middle East,Export,14,11471740,9621555.43,1850184.57,77,16.13
+2025-02-18,2025,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Institutional,23,25072323,15357774.88,9714548.12,83,38.75
+2024-12-02,2024,Q4,Steel Foundries,Matrix Metals,India,Industrial,11,18055257,13355230.86,4700026.14,86,26.03
+2025-12-17,2025,Q4,Steel Foundries,Matrix Metals,South East Asia,Export,20,35279020,27461674.91,7817345.09,79,22.16
+2025-05-26,2025,Q2,Shipping,Sanmar Shipping,North America,Industrial,19,19526395,16881578.09,2644816.91,87,13.54
+2025-09-29,2025,Q3,Chemicals,TCI Sanmar,Middle East,Industrial,57,12356916,9201627.05,3155288.95,89,25.53
+2025-08-08,2025,Q3,Speciality Chemicals,Cabot Sanmar,South East Asia,Export,61,45314033,29623938.96,15690094.04,85,34.63
+2025-12-09,2025,Q4,Shipping,Sanmar Shipping,North America,Institutional,5,10295015,7921135.14,2373879.86,89,23.06
+2025-08-14,2025,Q3,Speciality Chemicals,Cabot Sanmar,India,Channel Partner,50,33811450,25525086.42,8286363.58,84,24.51
+2025-05-28,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,India,Channel Partner,61,45767995,29925012.24,15842982.76,86,34.62
+2025-04-16,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Export,18,37019592,28671233.65,8348358.35,87,22.55
+2024-04-04,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Export,13,5305274,3858665.29,1446608.71,83,27.27
+2025-11-22,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Channel Partner,26,8592818,6031985.91,2560832.09,86,29.8
+2025-11-06,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,India,Institutional,53,26978007,20258092.14,6719914.86,82,24.91
+2024-06-14,2024,Q2,Engineering Technologies,XOMOX Sanmar,South East Asia,Channel Partner,15,11548185,8710942.72,2837242.28,78,24.57
+2024-06-27,2024,Q2,Speciality Chemicals,Cabot Sanmar,North America,Institutional,33,27798573,17931627.63,9866945.37,82,35.49
+2024-08-31,2024,Q3,Steel Foundries,Matrix Metals,South East Asia,Export,19,10364215,7735033.0,2629182.0,84,25.37
+2025-04-19,2025,Q2,Chemicals,Chemplast Cuddalore Vinyls,India,Export,39,17045496,12234237.24,4811258.76,95,28.23
+2025-06-18,2025,Q2,Shipping,Sanmar Shipping,North America,Institutional,13,24877684,20776332.72,4101351.28,81,16.49
+2024-03-20,2024,Q1,Shipping,Sanmar Shipping,Europe,Industrial,6,12713712,9281674.46,3432037.54,93,26.99
+2025-05-14,2025,Q2,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Institutional,67,24261303,19360875.19,4900427.81,82,20.2
+2025-11-18,2025,Q4,Shipping,Sanmar Shipping,Europe,Industrial,13,12223367,9239693.47,2983673.53,91,24.41
+2024-07-29,2024,Q3,Steel Foundries,Matrix Metals,South East Asia,Industrial,33,29362707,22249559.81,7113147.19,90,24.23
+2024-01-22,2024,Q1,Speciality Chemicals,Cabot Sanmar,North America,Channel Partner,33,17608074,11973098.18,5634975.82,90,32.0
+2024-10-30,2024,Q4,Shipping,Sanmar Shipping,North America,Channel Partner,18,42821352,31117986.94,11703365.06,82,27.33
+2025-04-09,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Industrial,35,28402885,19175857.78,9227027.22,96,32.49
+2024-10-02,2024,Q4,Speciality Chemicals,Cabot Sanmar,Middle East,Institutional,49,43067815,27295127.82,15772687.18,84,36.62
+2025-07-14,2025,Q3,Shipping,Sanmar Shipping,North America,Export,11,16909123,13850296.05,3058826.95,75,18.09
+2024-07-25,2024,Q3,Steel Foundries,Matrix Metals,Europe,Channel Partner,13,19315374,16045638.69,3269735.31,80,16.93
+2025-10-23,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Channel Partner,23,13034836,9786974.1,3247861.9,97,24.92
+2025-07-27,2025,Q3,Steel Foundries,Matrix Metals,Europe,Institutional,12,12524088,9601101.05,2922986.95,89,23.34
+2025-10-19,2025,Q4,Chemicals,Chemplast Cuddalore Vinyls,North America,Channel Partner,77,45043845,31888741.85,13155103.15,89,29.21
+2025-07-31,2025,Q3,Steel Foundries,Matrix Metals,North America,Institutional,18,25089210,17785571.29,7303638.71,92,29.11
+2024-01-05,2024,Q1,Speciality Chemicals,Cabot Sanmar,South East Asia,Industrial,19,6977940,5035364.12,1942575.88,92,27.84
+2024-11-03,2024,Q4,Engineering Technologies,XOMOX Sanmar,South East Asia,Export,31,45655064,32759770.97,12895293.03,91,28.25
+2025-12-17,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,North America,Industrial,51,37429512,25394797.6,12034714.4,92,32.15
+2024-06-17,2024,Q2,Shipping,Sanmar Shipping,India,Institutional,15,20378520,17551925.94,2826594.06,87,13.87
+2024-05-30,2024,Q2,Engineering Technologies,XOMOX Sanmar,Middle East,Export,32,21554176,15151770.61,6402405.39,95,29.7
+2024-01-02,2024,Q1,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,11,16230379,11484010.47,4746368.53,88,29.24
+2024-02-12,2024,Q1,Shipping,Sanmar Shipping,Middle East,Industrial,19,32611334,27643131.43,4968202.57,82,15.23
+2024-06-24,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,India,Export,39,10248303,6982310.04,3265992.96,89,31.87
+2025-09-12,2025,Q3,Engineering Technologies,BS&B Safety Systems,North America,Institutional,37,46235422,30657376.49,15578045.51,89,33.69
+2025-11-07,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Institutional,54,41985378,32584883.72,9400494.28,91,22.39
+2024-11-10,2024,Q4,Chemicals,Chemplast Cuddalore Vinyls,India,Institutional,101,40112150,30330358.01,9781791.99,92,24.39
+2025-09-07,2025,Q3,Engineering Technologies,Flowserve Sanmar,South East Asia,Channel Partner,21,19657155,12628846.12,7028308.88,92,35.75
+2025-09-28,2025,Q3,Chemicals,Chemplast Sanmar,India,Institutional,95,41125120,32421577.55,8703542.45,90,21.16
+2025-09-16,2025,Q3,Speciality Chemicals,Cabot Sanmar,North America,Export,30,9312990,7220936.51,2092053.49,80,22.46
+2024-06-11,2024,Q2,Steel Foundries,Matrix Metals,Europe,Export,35,59239040,49904040.39,9334999.61,86,15.76
+2025-12-27,2025,Q4,Shipping,Sanmar Shipping,Middle East,Channel Partner,9,12860667,10575006.5,2285660.5,71,17.77
+2025-08-04,2025,Q3,Shipping,Sanmar Shipping,India,Export,7,5145217,4353498.29,791718.71,81,15.39
+2024-02-03,2024,Q1,Steel Foundries,Matrix Metals,North America,Institutional,16,28315792,23743933.72,4571858.28,82,16.15
+2025-12-23,2025,Q4,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,7,4839618,3510292.76,1329325.24,89,27.47
+2024-03-16,2024,Q1,Shipping,Sanmar Shipping,India,Channel Partner,20,21031420,18506301.98,2525118.02,85,12.01
+2025-01-04,2025,Q1,Steel Foundries,Matrix Metals,Europe,Export,35,45282195,33733399.23,11548795.77,83,25.5
+2025-03-24,2025,Q1,Shipping,Sanmar Shipping,Middle East,Export,17,17768281,13523652.3,4244628.7,92,23.89
+2025-05-19,2025,Q2,Steel Foundries,Matrix Metals,Middle East,Channel Partner,15,23555790,19096752.57,4459037.43,79,18.93
+2024-06-01,2024,Q2,Steel Foundries,Matrix Metals,South East Asia,Export,34,54955526,39902673.5,15052852.5,75,27.39
+2025-07-14,2025,Q3,Engineering Technologies,XOMOX Sanmar,India,Industrial,31,25451310,17279120.74,8172189.26,79,32.11
+2024-12-25,2024,Q4,Steel Foundries,Matrix Metals,Europe,Industrial,19,32781346,24803719.38,7977626.62,91,24.34
+2025-02-13,2025,Q1,Steel Foundries,Matrix Metals,Europe,Export,23,13597922,10194903.62,3403018.38,78,25.03
+2024-03-12,2024,Q1,Shipping,Sanmar Shipping,India,Institutional,3,4576323,3503435.26,1072887.74,93,23.44
+2024-08-15,2024,Q3,Engineering Technologies,XOMOX Sanmar,Europe,Institutional,30,24441870,14979983.84,9461886.16,92,38.71
+2025-12-03,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Institutional,56,32863544,21861727.72,11001816.28,91,33.48
+2024-08-06,2024,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Institutional,27,35032986,23415541.76,11617444.24,82,33.16
+2024-07-27,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Industrial,45,23309865,15728454.92,7581410.08,88,32.52
+2025-04-07,2025,Q2,Chemicals,TCI Sanmar,India,Institutional,78,16649100,12744312.75,3904787.25,92,23.45
+2024-06-03,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Industrial,47,32355129,22736043.24,9619085.76,81,29.73
+2025-07-21,2025,Q3,Shipping,Sanmar Shipping,South East Asia,Channel Partner,11,8631832,6786588.83,1845243.17,71,21.38
+2025-04-20,2025,Q2,Shipping,Sanmar Shipping,North America,Export,13,26661765,19812690.47,6849074.53,90,25.69
+2025-07-15,2025,Q3,Shipping,Sanmar Shipping,North America,Institutional,16,31027584,25238061.49,5789522.51,92,18.66
+2024-04-14,2024,Q2,Shipping,Sanmar Shipping,Middle East,Institutional,3,7447257,6461761.34,985495.66,71,13.23
+2025-02-16,2025,Q1,Shipping,Sanmar Shipping,South East Asia,Channel Partner,8,7972856,6722301.99,1250554.01,86,15.69
+2025-12-12,2025,Q4,Shipping,Sanmar Shipping,Europe,Industrial,20,17803740,14382341.23,3421398.77,89,19.22
+2025-09-05,2025,Q3,Chemicals,Chemplast Sanmar,South East Asia,Export,103,61479979,47105536.53,14374442.47,89,23.38
+2024-05-03,2024,Q2,Speciality Chemicals,Cabot Sanmar,India,Institutional,35,24649625,16574943.89,8074681.11,82,32.76
+2024-04-27,2024,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Industrial,32,29816128,21484248.39,8331879.61,78,27.94
+2025-02-05,2025,Q1,Engineering Technologies,Flowserve Sanmar,India,Channel Partner,22,31745076,22368877.79,9376198.21,84,29.54
+2025-05-20,2025,Q2,Engineering Technologies,Flowserve Sanmar,North America,Institutional,32,30963648,23236505.37,7727142.63,85,24.96
+2024-08-16,2024,Q3,Engineering Technologies,XOMOX Sanmar,South East Asia,Industrial,30,12577650,9103084.17,3474565.83,85,27.62
+2024-06-25,2024,Q2,Chemicals,Chemplast Sanmar,South East Asia,Channel Partner,52,19818864,16147003.06,3671860.94,87,18.53
+2025-11-19,2025,Q4,Steel Foundries,Matrix Metals,North America,Industrial,14,21749308,16785961.56,4963346.44,81,22.82
+2024-08-20,2024,Q3,Steel Foundries,Matrix Metals,Middle East,Industrial,27,21508767,16958562.28,4550204.72,87,21.16
+2024-07-01,2024,Q3,Shipping,Sanmar Shipping,Middle East,Industrial,10,21285340,17496647.72,3788692.28,72,17.8
+2024-09-04,2024,Q3,Steel Foundries,Matrix Metals,Middle East,Export,15,16813395,12928697.2,3884697.8,85,23.1
+2024-02-15,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,India,Channel Partner,30,23579490,17800036.33,5779453.67,84,24.51
+2025-08-09,2025,Q3,Steel Foundries,Matrix Metals,India,Institutional,8,7847816,6031510.65,1816305.35,88,23.14
+2024-06-13,2024,Q2,Speciality Chemicals,Cabot Sanmar,North America,Industrial,71,23125197,16369209.23,6755987.77,83,29.21
+2024-09-01,2024,Q3,Speciality Chemicals,Cabot Sanmar,North America,Institutional,76,44364924,31784679.11,12580244.89,91,28.36
+2025-07-01,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,North America,Channel Partner,71,32672425,24285434.99,8386990.01,96,25.67
+2025-04-27,2025,Q2,Engineering Technologies,Flowserve Sanmar,South East Asia,Channel Partner,9,9793359,7408975.49,2384383.51,94,24.35
+2024-09-11,2024,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Industrial,37,38414288,25278601.88,13135686.12,78,34.19
+2025-03-29,2025,Q1,Shipping,Sanmar Shipping,Europe,Institutional,15,17234895,14765190.73,2469704.27,79,14.33
+2024-07-24,2024,Q3,Steel Foundries,Matrix Metals,Middle East,Industrial,13,22584809,17212414.75,5372394.25,89,23.79
+2025-11-14,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Institutional,77,27282409,17894516.8,9387892.2,91,34.41
+2024-06-20,2024,Q2,Engineering Technologies,Flowserve Sanmar,India,Channel Partner,29,21344203,14949758.67,6394444.33,82,29.96
+2025-09-22,2025,Q3,Engineering Technologies,XOMOX Sanmar,India,Export,25,16683400,12584030.19,4099369.81,88,24.57
+2024-04-11,2024,Q2,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,36,24775272,17483232.07,7292039.93,91,29.43
+2025-06-11,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Channel Partner,5,10195810,7344300.57,2851509.43,73,27.97
+2025-04-30,2025,Q2,Chemicals,Chemplast Sanmar,North America,Channel Partner,47,14515997,10725634.46,3790362.54,82,26.11
+2025-08-31,2025,Q3,Chemicals,TCI Sanmar,India,Channel Partner,42,23782458,16967218.88,6815239.12,86,28.66
+2025-09-04,2025,Q3,Speciality Chemicals,Cabot Sanmar,Middle East,Export,14,3659054,2836860.5,822193.5,93,22.47
+2024-05-06,2024,Q2,Chemicals,Chemplast Cuddalore Vinyls,Europe,Industrial,87,34467138,23442615.36,11024522.64,97,31.99
+2024-05-07,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Channel Partner,62,26718652,17291140.17,9427511.83,95,35.28
+2025-12-27,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Industrial,60,52666560,37711404.18,14955155.82,89,28.4
+2025-01-13,2025,Q1,Speciality Chemicals,Cabot Sanmar,Middle East,Channel Partner,11,6394586,4671802.54,1722783.46,95,26.94
+2024-11-02,2024,Q4,Chemicals,Chemplast Sanmar,Europe,Institutional,81,40369266,30285144.52,10084121.48,93,24.98
+2025-05-21,2025,Q2,Chemicals,Chemplast Cuddalore Vinyls,India,Institutional,88,44534424,35673260.2,8861163.8,98,19.9
+2025-12-31,2025,Q4,Chemicals,Chemplast Sanmar,Europe,Institutional,73,36738199,28507589.67,8230609.33,93,22.4
+2025-03-03,2025,Q1,Chemicals,TCI Sanmar,Europe,Export,68,23190108,17434534.98,5755573.02,87,24.82
+2024-09-01,2024,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Industrial,6,4285440,2839726.46,1445713.54,80,33.74
+2024-02-11,2024,Q1,Engineering Technologies,XOMOX Sanmar,South East Asia,Industrial,27,17337996,10593025.91,6744970.09,90,38.9
+2024-03-03,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,India,Institutional,65,48999145,36647844.47,12351300.53,86,25.21
+2024-02-18,2024,Q1,Steel Foundries,Matrix Metals,India,Institutional,16,26019712,21507469.75,4512242.25,78,17.34
+2025-08-20,2025,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Industrial,32,18546144,12940401.37,5605742.63,81,30.23
+2025-10-21,2025,Q4,Shipping,Sanmar Shipping,India,Institutional,16,36576448,27165839.42,9410608.58,72,25.73
+2024-06-13,2024,Q2,Steel Foundries,Matrix Metals,Middle East,Channel Partner,33,48512607,40642051.47,7870555.53,80,16.22
+2024-02-23,2024,Q1,Speciality Chemicals,Cabot Sanmar,North America,Export,13,6194214,4368385.01,1825828.99,80,29.48
+2025-05-31,2025,Q2,Shipping,Sanmar Shipping,North America,Export,6,10433526,7714577.22,2718948.78,70,26.06
+2024-09-05,2024,Q3,Shipping,Sanmar Shipping,India,Channel Partner,3,6940074,5340469.36,1599604.64,82,23.05
+2024-02-18,2024,Q1,Engineering Technologies,XOMOX Sanmar,Europe,Institutional,31,42011324,30270728.17,11740595.83,86,27.95
+2025-05-06,2025,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Export,9,7378488,4589042.05,2789445.95,94,37.81
+2024-09-23,2024,Q3,Speciality Chemicals,Cabot Sanmar,North America,Channel Partner,63,24108273,17122088.1,6986184.9,88,28.98
+2025-04-17,2025,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Middle East,Industrial,29,40071388,25217725.36,14853662.64,86,37.07
+2025-09-01,2025,Q3,Chemicals,Chemplast Sanmar,North America,Channel Partner,37,15491308,11237745.27,4253562.73,88,27.46
+2025-08-25,2025,Q3,Chemicals,Chemplast Sanmar,India,Institutional,79,25725955,19827522.11,5898432.89,88,22.93
+2025-03-21,2025,Q1,Speciality Chemicals,Cabot Sanmar,North America,Channel Partner,66,22456764,14678399.58,7778364.42,83,34.64
+2025-11-30,2025,Q4,Engineering Technologies,XOMOX Sanmar,South East Asia,Channel Partner,27,30817827,18848959.13,11968867.87,91,38.84
+2025-05-20,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Institutional,60,25005900,15646506.3,9359393.7,92,37.43
+2025-06-11,2025,Q2,Steel Foundries,Matrix Metals,South East Asia,Institutional,26,30957732,26124924.44,4832807.56,87,15.61
+2025-03-31,2025,Q1,Chemicals,TCI Sanmar,India,Export,60,15415500,10646226.69,4769273.31,83,30.94
+2025-03-04,2025,Q1,Engineering Technologies,BS&B Safety Systems,South East Asia,Industrial,29,11737286,8867914.12,2869371.88,82,24.45
+2024-05-01,2024,Q2,Shipping,Sanmar Shipping,Middle East,Export,11,13601038,11950597.55,1650440.45,79,12.13
+2024-05-31,2024,Q2,Shipping,Sanmar Shipping,Middle East,Institutional,3,6446703,5071115.39,1375587.61,91,21.34
+2025-02-10,2025,Q1,Chemicals,TCI Sanmar,South East Asia,Export,23,12190667,8734178.4,3456488.6,95,28.35
+2024-02-01,2024,Q1,Speciality Chemicals,Cabot Sanmar,North America,Institutional,45,33160050,23497817.27,9662232.73,97,29.14
+2025-03-17,2025,Q1,Steel Foundries,Matrix Metals,India,Export,20,12279460,10398541.91,1880918.09,88,15.32
+2024-03-19,2024,Q1,Steel Foundries,Matrix Metals,India,Industrial,25,41929800,30571384.53,11358415.47,86,27.09
+2024-09-12,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Industrial,30,15807810,10892705.48,4915104.52,93,31.09
+2024-08-19,2024,Q3,Engineering Technologies,XOMOX Sanmar,Middle East,Institutional,7,9513987,6622842.51,2891144.49,92,30.39
+2024-12-28,2024,Q4,Steel Foundries,Matrix Metals,India,Channel Partner,9,11503197,8825032.66,2678164.34,87,23.28
+2024-05-15,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Institutional,10,7779370,5045331.41,2734038.59,83,35.14
+2025-08-28,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,North America,Industrial,99,51616026,35865293.88,15750732.12,86,30.52
+2025-01-26,2025,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Industrial,61,23216295,14929685.86,8286609.14,80,35.69
+2025-06-15,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Channel Partner,24,18251568,14069404.87,4182163.13,86,22.91
+2024-12-25,2024,Q4,Engineering Technologies,BS&B Safety Systems,Europe,Institutional,33,40243203,27250754.62,12992448.38,85,32.28
+2024-07-05,2024,Q3,Speciality Chemicals,Cabot Sanmar,Middle East,Industrial,58,36795374,27454847.65,9340526.35,89,25.39
+2025-01-21,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,26,29027804,23816973.06,5210830.94,85,17.95
+2025-10-12,2025,Q4,Engineering Technologies,BS&B Safety Systems,Europe,Export,36,32261832,19656942.52,12604889.48,79,39.07
+2024-08-30,2024,Q3,Engineering Technologies,Flowserve Sanmar,South East Asia,Industrial,33,21655293,15779951.45,5875341.55,79,27.13
+2024-09-09,2024,Q3,Speciality Chemicals,Cabot Sanmar,Europe,Channel Partner,55,32065055,24304074.27,7760980.73,94,24.2
+2025-07-07,2025,Q3,Chemicals,TCI Sanmar,India,Institutional,83,29673330,22422500.95,7250829.05,89,24.44
+2025-06-20,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Channel Partner,10,6932810,5229158.44,1703651.56,86,24.57
+2025-06-17,2025,Q2,Shipping,Sanmar Shipping,Europe,Export,12,15234540,13284808.02,1949731.98,87,12.8
+2024-05-13,2024,Q2,Speciality Chemicals,Cabot Sanmar,North America,Export,71,45994865,28795527.65,17199337.35,88,37.39
+2024-06-26,2024,Q2,Shipping,Sanmar Shipping,India,Channel Partner,3,5719938,4367358.38,1352579.62,82,23.65
+2025-10-02,2025,Q4,Speciality Chemicals,Cabot Sanmar,Middle East,Institutional,63,20220921,14278591.75,5942329.25,92,29.39
+2024-04-28,2024,Q2,Shipping,Sanmar Shipping,India,Export,17,34662303,26631806.11,8030496.89,78,23.17
+2024-03-02,2024,Q1,Engineering Technologies,XOMOX Sanmar,South East Asia,Export,18,10247058,6232000.95,4015057.05,80,39.18
+2024-04-02,2024,Q2,Shipping,Sanmar Shipping,India,Export,5,5345715,4289334.32,1056380.68,81,19.76
+2025-05-22,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Channel Partner,48,17152944,11675089.32,5477854.68,95,31.94
+2025-08-15,2025,Q3,Steel Foundries,Matrix Metals,India,Export,14,15024282,12741115.16,2283166.84,88,15.2
+2025-01-19,2025,Q1,Chemicals,Chemplast Sanmar,North America,Institutional,91,30937725,25352514.8,5585210.2,82,18.05
+2024-10-02,2024,Q4,Steel Foundries,Matrix Metals,North America,Industrial,20,19958940,16075793.52,3883146.48,83,19.46
+2024-05-06,2024,Q2,Chemicals,Chemplast Sanmar,Middle East,Institutional,54,22538952,18309976.36,4228975.64,92,18.76
+2024-08-27,2024,Q3,Shipping,Sanmar Shipping,Europe,Industrial,17,21814111,17385626.1,4428484.9,89,20.3
+2024-02-19,2024,Q1,Steel Foundries,Matrix Metals,North America,Industrial,9,6693273,4907323.32,1785949.68,88,26.68
+2024-03-04,2024,Q1,Shipping,Sanmar Shipping,Europe,Industrial,16,13826160,11466149.31,2360010.69,77,17.07
+2024-11-01,2024,Q4,Speciality Chemicals,Custom Manufactured Chemicals,India,Export,64,43164288,27676896.13,15487391.87,92,35.88
+2024-10-22,2024,Q4,Steel Foundries,Matrix Metals,Europe,Export,23,25724396,20963145.94,4761250.06,79,18.51
+2024-06-23,2024,Q2,Engineering Technologies,BS&B Safety Systems,North America,Institutional,30,31577250,22028871.88,9548378.12,79,30.24
+2025-03-11,2025,Q1,Shipping,Sanmar Shipping,Europe,Channel Partner,7,7180012,6073153.28,1106858.72,73,15.42
+2024-04-27,2024,Q2,Steel Foundries,Matrix Metals,India,Industrial,18,15690240,12485154.85,3205085.15,88,20.43
+2024-11-17,2024,Q4,Engineering Technologies,Flowserve Sanmar,North America,Export,13,6603168,4143730.75,2459437.25,90,37.25
+2025-07-05,2025,Q3,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,22,18157700,13451254.31,4706445.69,77,25.92
+2024-12-03,2024,Q4,Chemicals,TCI Sanmar,India,Export,106,42999642,33241817.24,9757824.76,98,22.69
+2024-08-14,2024,Q3,Shipping,Sanmar Shipping,India,Institutional,18,21654774,18823269.66,2831504.34,74,13.08
+2024-12-18,2024,Q4,Steel Foundries,Matrix Metals,India,Channel Partner,12,12868524,9960859.98,2907664.02,82,22.6
+2025-10-25,2025,Q4,Steel Foundries,Matrix Metals,Middle East,Export,21,28575561,20146557.97,8429003.03,77,29.5
+2024-03-03,2024,Q1,Shipping,Sanmar Shipping,Middle East,Channel Partner,10,22884410,19672342.6,3212067.4,85,14.04
+2024-08-22,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Channel Partner,79,52709353,38819574.38,13889778.62,93,26.35
+2025-08-04,2025,Q3,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,34,60787580,50908491.02,9879088.98,89,16.25
+2025-08-17,2025,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Industrial,9,9416187,5804877.36,3611309.64,95,38.35
+2025-04-29,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Institutional,62,17435268,13112498.14,4322769.86,94,24.79
+2024-05-14,2024,Q2,Chemicals,TCI Sanmar,North America,Channel Partner,119,71314558,49445520.52,21869037.48,98,30.67
+2025-11-05,2025,Q4,Engineering Technologies,Flowserve Sanmar,India,Export,34,29744866,17911525.76,11833340.24,96,39.78
+2025-06-09,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Channel Partner,18,30274146,26108978.54,4165167.46,83,13.76
+2025-09-29,2025,Q3,Steel Foundries,Matrix Metals,India,Channel Partner,33,50511780,42214492.21,8297287.79,86,16.43
+2024-01-03,2024,Q1,Engineering Technologies,BS&B Safety Systems,India,Channel Partner,24,26115768,18194967.18,7920800.82,91,30.33
+2025-06-09,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Channel Partner,70,18637010,11668327.33,6968682.67,95,37.39
+2025-02-28,2025,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,India,Institutional,38,47224766,34800196.69,12424569.31,82,26.31
+2024-11-26,2024,Q4,Steel Foundries,Matrix Metals,North America,Export,22,20444116,15700891.03,4743224.97,76,23.2
+2025-08-31,2025,Q3,Engineering Technologies,BS&B Safety Systems,India,Export,29,40022987,26602998.79,13419988.21,90,33.53
+2025-12-14,2025,Q4,Steel Foundries,Matrix Metals,India,Export,10,7170150,5087798.27,2082351.73,85,29.04
+2025-01-10,2025,Q1,Chemicals,Chemplast Sanmar,Europe,Export,73,22727382,17288655.26,5438726.74,89,23.93
+2024-12-20,2024,Q4,Chemicals,Chemplast Sanmar,India,Institutional,51,24225867,17160443.0,7065424.0,97,29.16
+2024-08-19,2024,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Institutional,37,43485434,31660869.01,11824564.99,87,27.19
+2025-08-20,2025,Q3,Shipping,Sanmar Shipping,India,Institutional,8,7036504,6067927.37,968576.63,72,13.77
+2024-08-21,2024,Q3,Steel Foundries,Matrix Metals,North America,Channel Partner,20,32300240,23416522.31,8883717.69,91,27.5
+2025-11-24,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Export,67,22290833,14820260.24,7470572.76,92,33.51
+2025-06-13,2025,Q2,Steel Foundries,Matrix Metals,South East Asia,Industrial,12,15538836,12464597.51,3074238.49,79,19.78
+2024-04-13,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Industrial,71,61611741,39608015.62,22003725.38,96,35.71
+2025-08-28,2025,Q3,Steel Foundries,Matrix Metals,North America,Channel Partner,26,20534592,14629543.5,5905048.5,87,28.76
+2025-08-30,2025,Q3,Shipping,Sanmar Shipping,India,Industrial,12,10778700,8879674.29,1899025.71,80,17.62
+2025-05-15,2025,Q2,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,13,19213896,13798542.02,5415353.98,92,28.18
+2025-11-03,2025,Q4,Engineering Technologies,XOMOX Sanmar,Europe,Channel Partner,10,8346010,6240336.18,2105673.82,93,25.23
+2024-04-20,2024,Q2,Shipping,Sanmar Shipping,South East Asia,Institutional,15,29885085,25144662.86,4740422.14,78,15.86
+2024-03-01,2024,Q1,Shipping,Sanmar Shipping,Europe,Industrial,10,19712190,15333113.24,4379076.76,89,22.22
+2025-11-29,2025,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Middle East,Export,10,8260070,5202305.6,3057764.4,86,37.02
+2025-11-14,2025,Q4,Chemicals,TCI Sanmar,North America,Channel Partner,102,41815920,30261591.3,11554328.7,84,27.63
+2024-05-29,2024,Q2,Engineering Technologies,BS&B Safety Systems,North America,Export,19,13911800,9206311.91,4705488.09,92,33.82
+2024-02-26,2024,Q1,Engineering Technologies,XOMOX Sanmar,India,Institutional,39,57340608,41800816.44,15539791.56,87,27.1
+2024-09-23,2024,Q3,Steel Foundries,Matrix Metals,South East Asia,Institutional,19,17452545,14666797.6,2785747.4,87,15.96
+2024-12-05,2024,Q4,Speciality Chemicals,Cabot Sanmar,Europe,Channel Partner,25,22086825,14397691.54,7689133.46,82,34.81
+2025-05-04,2025,Q2,Shipping,Sanmar Shipping,North America,Institutional,9,8369442,6486099.48,1883342.52,90,22.5
+2025-03-01,2025,Q1,Steel Foundries,Matrix Metals,Europe,Institutional,32,56314624,39485031.31,16829592.69,85,29.88
+2024-03-13,2024,Q1,Chemicals,Chemplast Sanmar,North America,Industrial,67,24056618,18644103.09,5412514.91,84,22.5
+2024-11-28,2024,Q4,Speciality Chemicals,Cabot Sanmar,North America,Industrial,79,40489554,27923678.37,12565875.63,83,31.03
+2024-01-14,2024,Q1,Steel Foundries,Matrix Metals,North America,Export,20,33512860,24361479.13,9151380.87,79,27.31
+2025-08-14,2025,Q3,Chemicals,Chemplast Sanmar,North America,Industrial,75,19458375,14269189.19,5189185.81,94,26.67
+2024-10-19,2024,Q4,Speciality Chemicals,Cabot Sanmar,South East Asia,Industrial,57,41155995,27984428.28,13171566.72,93,32.0
+2025-07-05,2025,Q3,Chemicals,Chemplast Sanmar,Europe,Export,102,53666280,40104587.48,13561692.52,88,25.27
+2025-04-27,2025,Q2,Speciality Chemicals,Custom Manufactured Chemicals,India,Institutional,54,40231404,26147317.41,14084086.59,81,35.01
+2025-09-14,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Institutional,60,26008020,18865130.38,7142889.62,83,27.46
+2024-01-02,2024,Q1,Steel Foundries,Matrix Metals,India,Channel Partner,8,12291888,9492615.37,2799272.63,93,22.77
+2025-05-27,2025,Q2,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Institutional,100,43323700,32752709.31,10570990.69,85,24.4
+2025-06-14,2025,Q2,Engineering Technologies,Flowserve Sanmar,Middle East,Institutional,15,15852600,9694618.42,6157981.58,93,38.85
+2024-03-13,2024,Q1,Chemicals,Chemplast Cuddalore Vinyls,India,Export,29,13209355,9211614.57,3997740.43,97,30.26
+2024-02-07,2024,Q1,Steel Foundries,Matrix Metals,Europe,Institutional,18,12904434,10944263.22,1960170.78,94,15.19
+2024-05-31,2024,Q2,Engineering Technologies,XOMOX Sanmar,Middle East,Export,18,20134710,14482617.82,5652092.18,85,28.07
+2025-03-14,2025,Q1,Engineering Technologies,XOMOX Sanmar,North America,Institutional,35,28876120,18681960.48,10194159.52,92,35.3
+2025-11-05,2025,Q4,Steel Foundries,Matrix Metals,India,Institutional,27,27375246,20976865.3,6398380.7,94,23.37
+2025-07-08,2025,Q3,Steel Foundries,Matrix Metals,India,Channel Partner,32,51437152,43486524.84,7950627.16,85,15.46
+2024-08-01,2024,Q3,Engineering Technologies,Flowserve Sanmar,Europe,Channel Partner,29,22948599,15406791.39,7541807.61,89,32.86
+2025-08-05,2025,Q3,Speciality Chemicals,Cabot Sanmar,South East Asia,Industrial,63,43657488,30826608.3,12830879.7,96,29.39
+2025-06-16,2025,Q2,Speciality Chemicals,Cabot Sanmar,India,Institutional,47,41998213,31012581.97,10985631.03,88,26.16
+2025-11-23,2025,Q4,Engineering Technologies,Flowserve Sanmar,India,Institutional,12,17958120,12286820.91,5671299.09,89,31.58
+2024-07-14,2024,Q3,Shipping,Sanmar Shipping,Europe,Industrial,4,8385464,6672407.39,1713056.61,86,20.43
+2025-05-03,2025,Q2,Shipping,Sanmar Shipping,Middle East,Export,13,16744858,12454847.29,4290010.71,87,25.62
+2024-11-14,2024,Q4,Shipping,Sanmar Shipping,India,Export,14,11446778,8931177.5,2515600.5,81,21.98
+2024-07-20,2024,Q3,Engineering Technologies,Flowserve Sanmar,Europe,Export,24,11701440,7085896.61,4615543.39,93,39.44
+2024-05-01,2024,Q2,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,25,26084450,19145431.98,6939018.02,92,26.6
+2025-04-18,2025,Q2,Chemicals,TCI Sanmar,North America,Channel Partner,103,20101377,14558470.68,5542906.32,82,27.57
+2025-01-11,2025,Q1,Chemicals,Chemplast Sanmar,Middle East,Industrial,104,28655848,22917509.9,5738338.1,91,20.03
+2024-12-01,2024,Q4,Speciality Chemicals,Custom Manufactured Chemicals,North America,Export,36,31510692,20372426.02,11138265.98,92,35.35
+2025-12-06,2025,Q4,Shipping,Sanmar Shipping,Europe,Export,16,20983552,17443466.21,3540085.79,74,16.87
+2024-08-28,2024,Q3,Shipping,Sanmar Shipping,North America,Industrial,8,13264800,11173475.13,2091324.87,78,15.77
+2025-06-04,2025,Q2,Engineering Technologies,Flowserve Sanmar,North America,Export,11,10854712,7229657.65,3625054.35,78,33.4
+2024-01-23,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,North America,Channel Partner,73,64535796,41086119.53,23449676.47,83,36.34
+2025-02-26,2025,Q1,Steel Foundries,Matrix Metals,North America,Export,23,13093900,9581027.26,3512872.74,84,26.83
+2025-02-01,2025,Q1,Shipping,Sanmar Shipping,North America,Channel Partner,5,9102090,6771112.57,2330977.43,71,25.61
+2025-12-29,2025,Q4,Engineering Technologies,XOMOX Sanmar,Europe,Industrial,10,8730020,5466308.69,3263711.31,87,37.38
+2025-01-25,2025,Q1,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,23,18840772,12367156.92,6473615.08,94,34.36
+2025-07-13,2025,Q3,Chemicals,Chemplast Sanmar,Europe,Export,52,26038636,21199957.57,4838678.43,83,18.58
+2024-01-12,2024,Q1,Engineering Technologies,BS&B Safety Systems,North America,Institutional,28,34078772,23541922.26,10536849.74,88,30.92
+2024-11-23,2024,Q4,Engineering Technologies,Flowserve Sanmar,Europe,Channel Partner,7,10398801,7251382.78,3147418.22,79,30.27
+2025-10-17,2025,Q4,Chemicals,Chemplast Cuddalore Vinyls,North America,Export,84,46576740,37341949.63,9234790.37,85,19.83
+2024-03-27,2024,Q1,Engineering Technologies,BS&B Safety Systems,India,Export,8,10939720,8209647.17,2730072.83,93,24.96
+2025-09-15,2025,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Export,32,36338400,24101032.68,12237367.32,91,33.68
+2025-03-06,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Industrial,26,42003780,34123470.1,7880309.9,89,18.76
+2024-11-30,2024,Q4,Speciality Chemicals,Cabot Sanmar,South East Asia,Industrial,64,51360512,38184196.26,13176315.74,85,25.65
+2024-10-28,2024,Q4,Shipping,Sanmar Shipping,India,Channel Partner,7,11767609,9688839.32,2078769.68,82,17.67
+2025-10-29,2025,Q4,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Channel Partner,30,13902000,9481801.93,4420198.07,90,31.8
+2024-05-04,2024,Q2,Speciality Chemicals,Cabot Sanmar,North America,Institutional,31,27241653,20354467.2,6887185.8,82,25.28
+2024-10-05,2024,Q4,Shipping,Sanmar Shipping,Middle East,Institutional,17,13742001,11465510.07,2276490.93,87,16.57
+2025-07-03,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Channel Partner,102,36005490,28310581.4,7694908.6,85,21.37
+2025-11-10,2025,Q4,Engineering Technologies,Flowserve Sanmar,India,Export,31,35433744,23470537.22,11963206.78,86,33.76
+2025-12-28,2025,Q4,Shipping,Sanmar Shipping,Middle East,Industrial,20,39908560,33456158.34,6452401.66,90,16.17
+2025-10-14,2025,Q4,Shipping,Sanmar Shipping,South East Asia,Export,16,27564304,21537121.78,6027182.22,89,21.87
+2025-08-07,2025,Q3,Engineering Technologies,BS&B Safety Systems,South East Asia,Export,27,18765945,11897763.64,6868181.36,81,36.6
+2024-07-10,2024,Q3,Shipping,Sanmar Shipping,South East Asia,Export,17,39482398,30069917.8,9412480.2,76,23.84
+2025-11-01,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Industrial,18,11978280,9186315.25,2791964.75,95,23.31
+2024-12-26,2024,Q4,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Industrial,36,19205352,15312808.02,3892543.98,88,20.27
+2025-12-13,2025,Q4,Speciality Chemicals,Cabot Sanmar,Middle East,Export,36,13499640,9139835.66,4359804.34,81,32.3
+2024-08-27,2024,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Export,24,16715352,12258496.57,4456855.43,80,26.66
+2025-07-20,2025,Q3,Engineering Technologies,XOMOX Sanmar,India,Export,10,6029530,4267059.89,1762470.11,96,29.23
+2025-04-29,2025,Q2,Engineering Technologies,BS&B Safety Systems,India,Export,30,13385640,9467934.88,3917705.12,91,29.27
+2025-09-01,2025,Q3,Engineering Technologies,Flowserve Sanmar,India,Institutional,37,48858278,32482274.22,16376003.78,82,33.52
+2024-07-08,2024,Q3,Steel Foundries,Matrix Metals,North America,Channel Partner,24,23267088,18110903.14,5156184.86,83,22.16
+2024-01-22,2024,Q1,Speciality Chemicals,Cabot Sanmar,Middle East,Industrial,58,42714912,28560621.46,14154290.54,86,33.14
+2025-11-02,2025,Q4,Chemicals,Chemplast Cuddalore Vinyls,India,Institutional,51,28906290,20036904.27,8869385.73,88,30.68
+2025-10-19,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,North America,Export,47,40071119,27360439.33,12710679.67,96,31.72
+2025-02-14,2025,Q1,Steel Foundries,Matrix Metals,Middle East,Export,10,8416720,6293815.9,2122904.1,91,25.22
+2024-11-22,2024,Q4,Steel Foundries,Matrix Metals,South East Asia,Institutional,15,19956285,15439831.54,4516453.46,80,22.63
+2024-11-20,2024,Q4,Steel Foundries,Matrix Metals,Middle East,Industrial,19,15113721,11604150.74,3509570.26,82,23.22
+2025-04-10,2025,Q2,Speciality Chemicals,Cabot Sanmar,India,Channel Partner,50,14814100,11359530.34,3454569.66,96,23.32
+2024-02-24,2024,Q1,Engineering Technologies,XOMOX Sanmar,South East Asia,Industrial,6,7893840,5247218.03,2646621.97,82,33.53
+2025-12-09,2025,Q4,Shipping,Sanmar Shipping,South East Asia,Industrial,19,41898952,31339586.28,10559365.72,70,25.2
+2024-09-12,2024,Q3,Speciality Chemicals,Cabot Sanmar,South East Asia,Institutional,15,11652780,7836136.73,3816643.27,94,32.75
+2025-09-19,2025,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Channel Partner,6,4188030,3154684.72,1033345.28,95,24.67
+2025-05-17,2025,Q2,Chemicals,Chemplast Sanmar,India,Export,21,10527258,8063575.66,2463682.34,82,23.4
+2025-11-27,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Institutional,58,41185452,30434289.75,10751162.25,88,26.1
+2024-09-16,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Institutional,18,14131638,9704699.17,4426938.83,95,31.33
+2025-02-09,2025,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Export,22,15714028,11366722.49,4347305.51,92,27.67
+2025-04-23,2025,Q2,Engineering Technologies,Flowserve Sanmar,Europe,Channel Partner,39,18173961,11906330.36,6267630.64,81,34.49
+2025-02-20,2025,Q1,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Channel Partner,18,12756276,8337035.87,4419240.13,95,34.64
+2025-07-18,2025,Q3,Chemicals,TCI Sanmar,Europe,Institutional,75,36626100,27389459.24,9236640.76,85,25.22
+2024-11-22,2024,Q4,Engineering Technologies,BS&B Safety Systems,South East Asia,Channel Partner,23,21321253,12798742.18,8522510.82,78,39.97
+2025-10-14,2025,Q4,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Channel Partner,39,22237644,17311136.31,4926507.69,95,22.15
+2024-06-05,2024,Q2,Steel Foundries,Matrix Metals,South East Asia,Channel Partner,31,16911833,12991323.17,3920509.83,94,23.18
+2024-07-21,2024,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Industrial,29,42967386,30094265.9,12873120.1,83,29.96
+2025-11-06,2025,Q4,Steel Foundries,Matrix Metals,Europe,Institutional,13,14081171,10840453.73,3240717.27,91,23.01
+2025-11-13,2025,Q4,Chemicals,Chemplast Cuddalore Vinyls,North America,Institutional,42,9445758,6984879.87,2460878.13,98,26.05
+2025-02-19,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Industrial,8,11592688,8434411.32,3158276.68,78,27.24
+2024-09-13,2024,Q3,Chemicals,TCI Sanmar,Europe,Export,29,16552968,12277212.09,4275755.91,84,25.83
+2025-07-13,2025,Q3,Chemicals,TCI Sanmar,India,Industrial,95,37479305,28709483.91,8769821.09,83,23.4
+2024-01-09,2024,Q1,Shipping,Sanmar Shipping,Middle East,Institutional,4,4349824,3372291.03,977532.97,89,22.47
+2024-01-23,2024,Q1,Shipping,Sanmar Shipping,Europe,Industrial,3,5684829,4722082.68,962746.32,73,16.94
+2025-05-19,2025,Q2,Steel Foundries,Matrix Metals,Middle East,Channel Partner,28,22095136,16154378.29,5940757.71,84,26.89
+2025-05-28,2025,Q2,Shipping,Sanmar Shipping,Middle East,Channel Partner,9,14520735,12191195.84,2329539.16,73,16.04
+2025-04-08,2025,Q2,Chemicals,Chemplast Sanmar,North America,Institutional,63,15190371,10995174.32,4195196.68,89,27.62
+2024-02-08,2024,Q1,Shipping,Sanmar Shipping,India,Institutional,19,21217718,17722670.62,3495047.38,86,16.47
+2025-04-18,2025,Q2,Speciality Chemicals,Cabot Sanmar,South East Asia,Channel Partner,17,6004417,4532747.67,1471669.33,81,24.51
+2025-06-04,2025,Q2,Engineering Technologies,XOMOX Sanmar,South East Asia,Institutional,18,25761762,16788165.1,8973596.9,89,34.83
+2025-01-29,2025,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,South East Asia,Institutional,17,25104019,15793266.14,9310752.86,88,37.09
+2024-05-27,2024,Q2,Shipping,Sanmar Shipping,South East Asia,Export,5,10291545,8317176.0,1974369.0,74,19.18
+2025-10-02,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Industrial,43,16089224,12532871.23,3556352.77,89,22.1
+2025-01-26,2025,Q1,Steel Foundries,Matrix Metals,South East Asia,Export,9,15698115,13271972.95,2426142.05,84,15.45
+2024-02-07,2024,Q1,Engineering Technologies,Flowserve Sanmar,North America,Industrial,32,16350976,11847070.47,4503905.53,88,27.55
+2025-09-13,2025,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Institutional,74,20646074,13673532.26,6972541.74,93,33.77
+2024-09-27,2024,Q3,Engineering Technologies,XOMOX Sanmar,Europe,Export,8,6160256,3711876.97,2448379.03,91,39.74
+2025-12-27,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,North America,Channel Partner,66,54393042,40909099.11,13483942.89,94,24.79
+2024-12-25,2024,Q4,Shipping,Sanmar Shipping,India,Channel Partner,14,20688962,15221695.37,5467266.63,92,26.43
+2025-01-16,2025,Q1,Steel Foundries,Matrix Metals,Europe,Channel Partner,20,29966380,21981273.27,7985106.73,84,26.65
+2024-09-16,2024,Q3,Steel Foundries,Matrix Metals,India,Institutional,15,18527655,13261349.53,5266305.47,94,28.42
+2024-02-14,2024,Q1,Chemicals,Chemplast Cuddalore Vinyls,India,Channel Partner,65,25600510,18137472.21,7463037.79,96,29.15
+2025-01-13,2025,Q1,Shipping,Sanmar Shipping,Middle East,Institutional,14,20796580,17302749.74,3493830.26,77,16.8
+2025-07-16,2025,Q3,Shipping,Sanmar Shipping,South East Asia,Export,15,34661910,26578760.36,8083149.64,70,23.32
+2024-09-30,2024,Q3,Steel Foundries,Matrix Metals,India,Industrial,13,20989371,15646091.09,5343279.91,83,25.46
+2024-03-21,2024,Q1,Engineering Technologies,Flowserve Sanmar,Europe,Industrial,8,4587864,3156611.26,1431252.74,84,31.2
+2024-01-01,2024,Q1,Steel Foundries,Matrix Metals,India,Channel Partner,28,48975052,37132920.91,11842131.09,78,24.18
+2024-02-12,2024,Q1,Chemicals,TCI Sanmar,India,Channel Partner,79,24419927,18148205.74,6271721.26,88,25.68
+2024-08-06,2024,Q3,Engineering Technologies,Anderson Greenwood Crosby Sanmar,India,Institutional,5,6854770,4582567.06,2272202.94,79,33.15
+2025-05-28,2025,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Middle East,Channel Partner,10,9755920,6183100.45,3572819.55,96,36.62
+2025-08-04,2025,Q3,Steel Foundries,Matrix Metals,India,Export,9,14533344,10472978.8,4060365.2,88,27.94
+2025-06-05,2025,Q2,Engineering Technologies,Flowserve Sanmar,South East Asia,Institutional,40,53549760,32636604.81,20913155.19,84,39.05
+2024-10-26,2024,Q4,Chemicals,Chemplast Cuddalore Vinyls,Middle East,Export,22,6517148,5067847.7,1449300.3,90,22.24
+2024-10-19,2024,Q4,Speciality Chemicals,Cabot Sanmar,India,Export,68,17013736,12615763.02,4397972.98,88,25.85
+2024-06-12,2024,Q2,Steel Foundries,Matrix Metals,Middle East,Industrial,14,10710098,8513008.14,2197089.86,93,20.51
+2025-07-22,2025,Q3,Chemicals,TCI Sanmar,Middle East,Export,28,11452476,8107308.53,3345167.47,98,29.21
+2024-03-04,2024,Q1,Chemicals,Chemplast Cuddalore Vinyls,India,Industrial,107,27072605,19724490.3,7348114.7,97,27.14
+2025-05-27,2025,Q2,Chemicals,Chemplast Sanmar,North America,Channel Partner,72,37041624,25938166.06,11103457.94,82,29.98
+2024-09-17,2024,Q3,Steel Foundries,Matrix Metals,India,Industrial,11,11043912,8428961.84,2614950.16,91,23.68
+2025-12-06,2025,Q4,Speciality Chemicals,Cabot Sanmar,North America,Institutional,28,11623276,7693804.0,3929472.0,83,33.81
+2024-06-18,2024,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Europe,Institutional,6,5137986,3887166.85,1250819.15,95,24.34
+2024-11-13,2024,Q4,Shipping,Sanmar Shipping,India,Export,11,26375074,22934943.91,3440130.09,88,13.04
+2024-04-24,2024,Q2,Chemicals,Chemplast Cuddalore Vinyls,North America,Export,30,13136880,9986142.06,3150737.94,97,23.98
+2024-08-10,2024,Q3,Steel Foundries,Matrix Metals,Middle East,Export,25,24459950,19971848.49,4488101.51,79,18.35
+2024-03-17,2024,Q1,Engineering Technologies,Anderson Greenwood Crosby Sanmar,India,Channel Partner,12,6907080,4618293.06,2288786.94,80,33.14
+2025-05-06,2025,Q2,Shipping,Sanmar Shipping,South East Asia,Industrial,8,15576688,13055177.94,2521510.06,76,16.19
+2025-02-02,2025,Q1,Shipping,Sanmar Shipping,Europe,Industrial,10,15738100,13696376.81,2041723.19,76,12.97
+2024-04-24,2024,Q2,Shipping,Sanmar Shipping,India,Channel Partner,6,7342104,6004408.59,1337695.41,72,18.22
+2024-01-28,2024,Q1,Steel Foundries,Matrix Metals,Middle East,Institutional,24,14621808,11774230.53,2847577.47,94,19.47
+2025-12-12,2025,Q4,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Industrial,37,24027726,15348509.18,8679216.82,86,36.12
+2024-07-30,2024,Q3,Steel Foundries,Matrix Metals,Middle East,Export,33,55868604,39793464.28,16075139.72,81,28.77
+2025-08-22,2025,Q3,Steel Foundries,Matrix Metals,North America,Industrial,34,48863304,38296694.01,10566609.99,77,21.62
+2025-09-22,2025,Q3,Shipping,Sanmar Shipping,India,Institutional,5,5133965,4046400.96,1087564.04,83,21.18
+2024-07-19,2024,Q3,Chemicals,TCI Sanmar,North America,Channel Partner,74,29556710,21511046.18,8045663.82,83,27.22
+2024-12-31,2024,Q4,Steel Foundries,Matrix Metals,Middle East,Institutional,26,13817648,11077165.2,2740482.8,82,19.83
+2024-02-09,2024,Q1,Shipping,Sanmar Shipping,North America,Institutional,8,14493760,11273565.36,3220194.64,88,22.22
+2024-07-16,2024,Q3,Steel Foundries,Matrix Metals,India,Institutional,10,10764340,7954972.24,2809367.76,79,26.1
+2024-09-11,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,Middle East,Industrial,57,40975248,30757383.61,10217864.39,92,24.94
+2024-01-09,2024,Q1,Chemicals,Chemplast Sanmar,South East Asia,Industrial,106,35114620,24337197.84,10777422.16,87,30.69
+2025-05-20,2025,Q2,Engineering Technologies,BS&B Safety Systems,India,Industrial,29,26390870,16534007.52,9856862.48,93,37.35
+2025-02-12,2025,Q1,Speciality Chemicals,Cabot Sanmar,Europe,Industrial,72,27458424,17473599.3,9984824.7,89,36.36
+2025-01-13,2025,Q1,Engineering Technologies,BS&B Safety Systems,Europe,Channel Partner,24,27297504,18785160.51,8512343.49,82,31.18
+2025-08-10,2025,Q3,Engineering Technologies,BS&B Safety Systems,India,Industrial,38,47964512,29063295.9,18901216.1,85,39.41
+2025-11-30,2025,Q4,Chemicals,Chemplast Sanmar,Europe,Channel Partner,96,21813984,15639949.45,6174034.55,84,28.3
+2025-04-19,2025,Q2,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Export,105,46109280,36347972.33,9761307.67,98,21.17
+2024-09-25,2024,Q3,Steel Foundries,Matrix Metals,Middle East,Export,30,45954210,34039252.44,11914957.56,82,25.93
+2024-12-10,2024,Q4,Steel Foundries,Matrix Metals,India,Institutional,8,10463640,7886925.31,2576714.69,86,24.63
+2025-09-30,2025,Q3,Steel Foundries,Matrix Metals,Middle East,Channel Partner,12,20446560,15450848.41,4995711.59,77,24.43
+2024-10-19,2024,Q4,Chemicals,Chemplast Cuddalore Vinyls,India,Institutional,43,18848147,14327378.7,4520768.3,98,23.99
+2024-06-01,2024,Q2,Steel Foundries,Matrix Metals,North America,Institutional,16,24487584,18751306.84,5736277.16,81,23.43
+2024-08-13,2024,Q3,Speciality Chemicals,Custom Manufactured Chemicals,South East Asia,Industrial,34,14200066,9186764.96,5013301.04,86,35.3
+2024-06-27,2024,Q2,Speciality Chemicals,Custom Manufactured Chemicals,North America,Channel Partner,25,16071275,11423262.96,4648012.04,81,28.92
+2024-01-19,2024,Q1,Chemicals,Chemplast Cuddalore Vinyls,South East Asia,Channel Partner,39,22402029,16505164.94,5896864.06,92,26.32
+2025-07-29,2025,Q3,Chemicals,Chemplast Cuddalore Vinyls,Europe,Export,55,13562010,10351754.55,3210255.45,90,23.67
+2024-01-29,2024,Q1,Speciality Chemicals,Custom Manufactured Chemicals,Europe,Export,51,35646297,24250889.44,11395407.56,85,31.97
+2024-10-04,2024,Q4,Engineering Technologies,Anderson Greenwood Crosby Sanmar,North America,Export,14,11803876,7576899.24,4226976.76,92,35.81
+2025-06-01,2025,Q2,Engineering Technologies,Anderson Greenwood Crosby Sanmar,Middle East,Industrial,39,49015629,34646275.59,14369353.41,90,29.32
