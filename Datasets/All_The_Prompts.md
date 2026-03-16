@@ -400,9 +400,7 @@ Structure the output as a professional Google-style executive report with insigh
 
 ---
 
-Here is your **prompt formatted in Markdown exactly like the previous ones**, with **no rephrasing or modification**, and placed inside a **copy-friendly code block**.
 
----
 
 # Website Revamping Prompt
 
